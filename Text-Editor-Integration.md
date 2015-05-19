@@ -10,7 +10,7 @@ You can, of course, use Emacs as a front-end of the [Interactive Translate Shell
 
     $ trans -emacs
 
-<img src="http://i.imgur.com/ASYkpn5.png" width="70%" />
+![](http://i.imgur.com/ASYkpn5.png)
 
 ### Translate on the Fly
 
