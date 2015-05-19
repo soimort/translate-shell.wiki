@@ -1,0 +1,37 @@
+`trans` is a command-line program which can be easily integrated with any text editor. Below are some useful tips.
+
+Feel free to add to the list if you have done amazing things integrating Translate Shell with your favorite editor. (Vim scripts, Emacs modes, Atom packages, Sublime Text plugins, or anything else!)
+
+## GNU Emacs
+
+### Front-end of Interactive Shell
+
+You can, of course, use Emacs as a front-end of the [Interactive Translate Shell](https://github.com/soimort/translate-shell/wiki/REPL), in the same way you emulate your favorite shell with <kbd>M-x shell</kbd>. There is a shortcut for starting Emacs with an interactive Translate Shell session:
+
+    $ trans -emacs
+
+<img src="http://i.imgur.com/ASYkpn5.png" width="70%" />
+
+### Translate on the Fly
+
+When editing a text file, viewing the translation of a region is just one single command: (translating to Japanese, for example)
+
+<kbd>M-| trans :ja</kbd>
+
+### Minor Mode
+
+There is a (really) simple minor mode for Emacs [google-translate-mode.el](https://github.com/soimort/translate-shell/raw/develop/google-translate-mode.el) which you may use as a starting point.
+
+* <kbd>C-c -</kbd> Show translation of the current word in message buffer.
+* <kbd>C-c =</kbd> View verbose translation of the current word in popup dialog.
+* <kbd>C-c +</kbd> Insert translation of the current word after the current position.
+
+## Vim
+
+### Translate on the Fly
+
+Add this line to your `~/.vimrc`: (translating to Japanese, for example)
+
+    set keywordprg=trans\ :ja
+
+Use <kbd>Shift-K</kbd> to view the translation of the word under the cursor.
