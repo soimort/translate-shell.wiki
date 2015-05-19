@@ -1,0 +1,20 @@
+## FreeBSD
+
+Available in FreeBSD Ports collection:
+
+    $ cd /usr/ports/textproc/google-translate-cli
+    $ make && make install
+
+## Debian / Ubuntu
+
+Available in Debian Unstable:
+
+    $ apt-get install translate-shell
+
+## Arch Linux
+
+Available in the [Arch User Repository](https://aur.archlinux.org/packages/translate-shell/):
+
+    $ cower -d translate-shell
+    $ cd translate-shell/
+    $ makepkg -si
