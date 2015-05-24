@@ -1,3 +1,5 @@
+***91** languages in total. Generated from the source code of Translate Shell 0.9-dev.*
+
 | Code | Name | Family | [Writing system](https://github.com/soimort/translate-shell/wiki/Writing-Systems-and-Fonts) | Is [RTL](http://en.wikipedia.org/wiki/Right-to-left)? | Has dictionary? |
 | :--: | ---: | -----: | :------------: | :---------------------------------------------------: | :-------------: |
 | **`af`** <br/> [`afr`](http://www.ethnologue.com/language/afr) | **[Afrikaans](http://en.wikipedia.org/wiki/Afrikaans_language)** <br/> **Afrikaans** | Indo-European | `Latn` |  |  |
