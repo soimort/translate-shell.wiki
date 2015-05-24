@@ -4,12 +4,13 @@ In case you see any small boxes ▯ ("tofu character") in the Sample column, you
 
 | ISO 15924 Code | Script        | Sample        | Is [RTL](http://en.wikipedia.org/wiki/Right-to-left)? | Languages |
 | -------------- | :-----------: | ------------: | :-----: | --------- |
-| `Arab`         | **[Arabic](http://en.wikipedia.org/wiki/Arabic_script)** | العربية | ✓ | Arabic, Persian, Urdu |
+| `Arab`         | **[Arabic](http://en.wikipedia.org/wiki/Arabic_script)** | العربية | ✓ | Arabic, Pashto, Persian, Sindhi, Urdu, Uyghur |
 | `Armn`         | **[Armenian](http://en.wikipedia.org/wiki/Armenian_alphabet)** | հայերեն | | Armenian |
-| `Beng`         | **[Bengali](http://en.wikipedia.org/wiki/Bengali_alphabet)** | বাঙালি | | Bengali |
-| `Cyrl`         | **[Cyrillic](http://en.wikipedia.org/wiki/Cyrillic_script)** | кириллица | | Belarusian, Bulgarian, Kazakh, Macedonian, Mongolian, Russian, Serbian, Tajik, Ukrainian |
+| `Beng`         | **[Bengali](http://en.wikipedia.org/wiki/Bengali_alphabet)** | বাঙালি | | Assamese, Bengali |
+| `Cher`         | **[Cherokee](http://en.wikipedia.org/wiki/Cherokee_syllabary)** | ᏣᎳᎩ | | Cherokee |
+| `Cyrl`         | **[Cyrillic](http://en.wikipedia.org/wiki/Cyrillic_script)** | кириллица | | Bashkir, Belarusian, Bulgarian, Kazakh, Kyrgyz, Macedonian, Mongolian, Russian, Serbian, Tajik, Tatar, Ukrainian |
 | `Deva`         | **[Devanagari](http://en.wikipedia.org/wiki/Devanagari)** (Nagari) | देवनागरी | | Hindi, Marathi, Nepali |
-| `Ethi`         | **[Ethiopic](http://en.wikipedia.org/wiki/Ge%27ez_script)** (Geʻez) | ግዕዝ | | Amharic |
+| `Ethi`         | **[Ethiopic](http://en.wikipedia.org/wiki/Ge%27ez_script)** (Geʻez) | ግዕዝ | | Amharic, Tigrinya |
 | `Geor`         | **[Georgian](http://en.wikipedia.org/wiki/Georgian_scripts)** (Mkhedruli) | ქართული | | Georgian |
 | `Grek`         | **[Greek](http://en.wikipedia.org/wiki/Greek_alphabet)** | ελληνικά | | Greek |
 | `Gujr`         | **[Gujarati](http://en.wikipedia.org/wiki/Gujarati_alphabet)** | ગુજરાતી | | Gujarati |
@@ -22,13 +23,15 @@ In case you see any small boxes ▯ ("tofu character") in the Sample column, you
 | `Knda`         | **[Kannada](http://en.wikipedia.org/wiki/Kannada_alphabet)** | ಕನ್ನಡ | | Kannada |
 | `Kore`         | **[Korean](http://en.wikipedia.org/wiki/Korean_writing_system)** ([Hangul](http://en.wikipedia.org/wiki/Hangul) + Han) | 한글 | | Korean |
 | `Laoo`         | **[Lao](http://en.wikipedia.org/wiki/Lao_alphabet)** | ລາວ | | Lao |
-| `Latn`         | **[Latin](http://en.wikipedia.org/wiki/Latin_script)** | Latin | | Afrikaans, Albanian, Azerbaijani, Basque, Bosnian, Catalan, Cebuano, Chichewa, Croatian, Czech, Danish, Dutch, English, Esperanto, Estonian, Filipino, Finnish, French, Galician, German, Haitian Creole, Hausa, Hmong, Hungarian, Icelandic, Igbo, Indonesian, Irish, Italian, Javanese, Latin, Latvian, Lithuanian, Malagasy, Malay, Maltese, Maori, Norwegian, Polish, Portuguese, Romanian, Sesotho, Slovak, Slovenian, Somali, Spanish, Sundanese, Swahili, Swedish, Turkish, Uzbek, Vietnamese, Welsh, Yoruba, Zulu |
+| `Latn`         | **[Latin](http://en.wikipedia.org/wiki/Latin_script)** | Latin | | Afrikaans, Albanian, Azerbaijani, Basque, Bosnian, Breton, Catalan, Cebuano, Chichewa, Corsican, Croatian, Czech, Danish, Dutch, English, Esperanto, Estonian, Faroese, Fijian, Filipino, Finnish, French, Galician, German, Guarani, Haitian Creole, Hausa, Hmong, Hungarian, Icelandic, Igbo, Indonesian, Interlingue, Irish, Italian, Javanese, Kinyarwanda, Kurdish, Latin, Latvian, Lithuanian, Luxembourgish, Malagasy, Malay, Maltese, Maori, Norwegian, Occitan, Oromo, Polish, Portuguese, Romanian, Romansh, Samoan, Scottish Gaelic, Sesotho, Shona, Slovak, Slovenian, Somali, Spanish, Sundanese, Swahili, Swedish, Turkish, Turkmen, Uzbek, Vietnamese, Volapük, Welsh, Western Frisian, Wolof, Xhosa, Yoruba, Zulu |
 | `Mlym`         | **[Malayalam](http://en.wikipedia.org/wiki/Malayalam_alphabet)** | മലയാളം | | Malayalam |
 | `Mymr`         | **[Myanmar](http://en.wikipedia.org/wiki/Burmese_alphabet)** | မြန်မာ | | Myanmar |
+| `Orya`         | **[Oriya](http://en.wikipedia.org/wiki/Oriya_alphabet)** | ଉତ୍କଳ ଲିପି | | Oriya |
 | `Sinh`         | **[Sinhala](http://en.wikipedia.org/wiki/Sinhala_alphabet)** | සිංහල | | Sinhala |
 | `Taml`         | **[Tamil](http://en.wikipedia.org/wiki/Tamil_script)** | தமிழ் | | Tamil |
 | `Telu`         | **[Telugu](http://en.wikipedia.org/wiki/Telugu_alphabet)** | తెలుగు | | Telugu |
 | `Thai`         | **[Thai](http://en.wikipedia.org/wiki/Thai_alphabet)** | ไทย | | Thai |
+| `Tibt`         | **[Tibetan](http://en.wikipedia.org/wiki/Tibetan_alphabet)** | དབུ་ཅན་ | | Dzongkha, Tibetan |
 
 Reference: http://en.wikipedia.org/wiki/ISO_15924
 
@@ -38,10 +41,10 @@ The following list includes only **fonts with a free / open license**.
 
 | Font Family    | Major Coverage | Scripts |
 | -------------- | -------------- | ------- |
-| [Google Noto Fonts](https://www.google.com/get/noto/) | Pan-Unicode | Arabic, Armenian, Bengali, Cyrillic, Devanagari, Ethiopic, Georgian, Greek, Gujarati, Gurmukhi, Hebrew, Kannada, Khmer, Lao, Latin, Malayalam, Myanmar, Sinhala, Tamil, Telugu, Thai, CJK |
-| [GNU FreeFont](http://www.gnu.org/software/freefont/) | Pan-Unicode | Arabic, Armenian, Bengali, Cyrillic, Devanagari, Ethiopic, Georgian, Greek, Gujarati, Gurmukhi, Hebrew, Latin, Malayalam, Sinhala, Tamil, Thai |
-| [GNU Unifont](http://unifoundry.com/unifont.html) | Pan-Unicode | Arabic, Armenian, Bengali, Cyrillic, Devanagari, Ethiopic, Georgian, Greek, Gujarati, Gurmukhi, Hebrew, Kannada, Khmer, Lao, Latin, Malayalam, Myanmar, Sinhala, Tamil, Telugu, Thai, CJK |
-| [DejaVu](http://dejavu-fonts.org/wiki/Main_Page) | Western | Armenian, Cyrillic, Georgian, Greek, Latin |
+| [Google Noto Fonts](https://www.google.com/get/noto/) | Pan-Unicode | Arabic, Armenian, Bengali, Cherokee, Cyrillic, Devanagari, Ethiopic, Georgian, Greek, Gujarati, Gurmukhi, Hebrew, Kannada, Khmer, Lao, Latin, Malayalam, Myanmar, Oriya, Sinhala, Tamil, Telugu, Thai, CJK |
+| [GNU FreeFont](http://www.gnu.org/software/freefont/) | Pan-Unicode | Arabic, Armenian, Bengali, Cherokee, Cyrillic, Devanagari, Ethiopic, Georgian, Greek, Gujarati, Gurmukhi, Hebrew, Latin, Malayalam, Oriya, Sinhala, Tamil, Thai |
+| [GNU Unifont](http://unifoundry.com/unifont.html) | Pan-Unicode | Arabic, Armenian, Bengali, Cherokee, Cyrillic, Devanagari, Ethiopic, Georgian, Greek, Gujarati, Gurmukhi, Hebrew, Kannada, Khmer, Lao, Latin, Malayalam, Myanmar, Oriya, Sinhala, Tamil, Telugu, Thai, Tibetan, CJK |
+| [DejaVu](http://dejavu-fonts.org/wiki/Main_Page) | Western | Arabic, Armenian, Cyrillic, Georgian, Greek, Hebrew, Latin |
 | [Droid](http://www.droidfonts.com/) | Western | Cyrillic, Greek, Latin, CJK
 | [Linux Libertine](http://linuxlibertine.sourceforge.net/) | Western | Cyrillic, Greek, Hebrew, Latin |
 | [Ubuntu Font Family](http://font.ubuntu.com/) | Western | Cyrillic, Greek, Latin |
