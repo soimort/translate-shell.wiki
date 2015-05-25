@@ -2,6 +2,7 @@ A configuration file ("initialization script") can be put into one of the follow
 
 * `.trans` under the current working directory;
 * `~/.translate-shell/init.trans` under user's home directory;
+* `~/.config/translate-shell/init.trans` under user's home directory;
 * `/etc/translate-shell` (not recommended).
 
 A sample `init.trans` file:
