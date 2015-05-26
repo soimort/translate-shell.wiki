@@ -2,7 +2,7 @@
 
 In case you see any small boxes ▯ ("tofu character") in the Sample column, you are missing corresponding fonts for that writing system. Please refer to the [Unicode Fonts](https://github.com/soimort/translate-shell/wiki/Writing-Systems-and-Fonts#unicode-fonts) section below.
 
-| ISO 15924 Code | Script        | Sample        | Is [RTL](http://en.wikipedia.org/wiki/Right-to-left)? | Languages |
+| [ISO 15924](http://en.wikipedia.org/wiki/ISO_15924) Code | Script        | Sample        | Is [RTL](http://en.wikipedia.org/wiki/Right-to-left)? | Languages |
 | -------------- | :-----------: | ------------: | :-----: | --------- |
 | `Arab`         | **[Arabic](http://en.wikipedia.org/wiki/Arabic_script)** | العربية | ✓ | Arabic, Pashto, Persian, Sindhi, Urdu, Uyghur |
 | `Armn`         | **[Armenian](http://en.wikipedia.org/wiki/Armenian_alphabet)** | հայերեն | | Armenian |
