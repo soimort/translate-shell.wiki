@@ -1,4 +1,4 @@
-***124*** *languages in total. Generated from the source code of Translate Shell 0.9.0.*
+***125*** *languages in total. Generated from the source code of Translate Shell 0.9.1-dev.*
 
 | Code | Name | Family | [Writing system](https://github.com/soimort/translate-shell/wiki/Writing-Systems-and-Fonts) | Is [RTL](http://en.wikipedia.org/wiki/Right-to-left)? | Has dictionary? |
 | :--: | ---: | -----: | :------------: | :---------------------------------------------------: | :-------------: |
@@ -41,6 +41,7 @@
 | **`gn`** <br/> [`grn`](http://www.ethnologue.com/language/grn) | **[Guarani](http://en.wikipedia.org/wiki/Guarani_language)** <br/> **Avañe'ẽ** | Tupian | `Latn` |  |  |
 | **`gu`** <br/> [`guj`](http://www.ethnologue.com/language/guj) | **[Gujarati](http://en.wikipedia.org/wiki/Gujarati_language)** <br/> **ગુજરાતી** | Indo-European | `Gujr` |  |  |
 | **`ha`** <br/> [`hau`](http://www.ethnologue.com/language/hau) | **[Hausa](http://en.wikipedia.org/wiki/Hausa_language)** <br/> **Hausa** | Afro-Asiatic | `Latn` |  |  |
+| **`haw`** <br/> [`haw`](http://www.ethnologue.com/language/haw) | **[Hawaiian](http://en.wikipedia.org/wiki/Hawaiian_language)** <br/> **ʻŌlelo Hawaiʻi** | Austronesian | `Latn` |  |  |
 | **`he`** <br/> [`heb`](http://www.ethnologue.com/language/heb) | **[Hebrew](http://en.wikipedia.org/wiki/Hebrew_language)** <br/> **עִבְרִית** | Afro-Asiatic | `Hebr` | ✓ |  |
 | **`hi`** <br/> [`hin`](http://www.ethnologue.com/language/hin) | **[Hindi](http://en.wikipedia.org/wiki/Hindi_language)** <br/> **हिन्दी** | Indo-European | `Deva` |  |  |
 | **`hmn`** <br/> [`hmn`](http://www.ethnologue.com/language/hmn) | **[Hmong](http://en.wikipedia.org/wiki/Hmong_language)** <br/> **Hmoob** | Hmong-Mien | `Latn` |  |  |
