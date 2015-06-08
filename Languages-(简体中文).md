@@ -1,4 +1,6 @@
-***125*** *languages in total. Generated from the source code of Translate Shell 0.9.1-dev.*
+*支持 125 种语言。*
+
+*多语种版本: [英语](https://github.com/soimort/translate-shell/wiki/Languages) | [汉语 (简体中文)](https://github.com/soimort/translate-shell/wiki/Languages-%28%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87%29)*
 
 | 代码 | 语言 | 语系 | [文字](https://github.com/soimort/translate-shell/wiki/Writing-Systems-and-Fonts) | [右起书写](http://en.wikipedia.org/wiki/Right-to-left)? | 字典? |
 | :--: | ---: | -----: | :------------: | :---------------------------------------------------: | :-------------: |
