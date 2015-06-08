@@ -34,9 +34,9 @@
 | **`fj`** <br/> [`fij`](http://www.ethnologue.com/language/fij) | **[Fijian](http://en.wikipedia.org/wiki/Fijian_language)** <br/> **Vosa Vakaviti** | Austronesian | `Latn` |  |  |
 | **`fo`** <br/> [`fao`](http://www.ethnologue.com/language/fao) | **[Faroese](http://en.wikipedia.org/wiki/Faroese_language)** <br/> **Føroyskt** | Indo-European | `Latn` |  |  |
 | **`fr`** <br/> [`fra`](http://www.ethnologue.com/language/fra) | **[French](http://en.wikipedia.org/wiki/French_language)** <br/> **Français** | Indo-European | `Latn` |  | ✓ |
-| **`fy`** <br/> [`fry`](http://www.ethnologue.com/language/fry) | **[Western Frisian](http://en.wikipedia.org/wiki/Western_language)** <br/> **Frysk** | Indo-European | `Latn` |  |  |
+| **`fy`** <br/> [`fry`](http://www.ethnologue.com/language/fry) | **[Western Frisian](http://en.wikipedia.org/wiki/Western_Frisian)** <br/> **Frysk** | Indo-European | `Latn` |  |  |
 | **`ga`** <br/> [`gle`](http://www.ethnologue.com/language/gle) | **[Irish](http://en.wikipedia.org/wiki/Irish_language)** <br/> **Gaeilge** | Indo-European | `Latn` |  |  |
-| **`gd`** <br/> [`gla`](http://www.ethnologue.com/language/gla) | **[Scottish Gaelic](http://en.wikipedia.org/wiki/Scottish_language)** <br/> **Gàidhlig** | Indo-European | `Latn` |  |  |
+| **`gd`** <br/> [`gla`](http://www.ethnologue.com/language/gla) | **[Scottish Gaelic](http://en.wikipedia.org/wiki/Scottish_Gaelic)** <br/> **Gàidhlig** | Indo-European | `Latn` |  |  |
 | **`gl`** <br/> [`glg`](http://www.ethnologue.com/language/glg) | **[Galician](http://en.wikipedia.org/wiki/Galician_language)** <br/> **Galego** | Indo-European | `Latn` |  |  |
 | **`gn`** <br/> [`grn`](http://www.ethnologue.com/language/grn) | **[Guarani](http://en.wikipedia.org/wiki/Guarani_language)** <br/> **Avañe'ẽ** | Tupian | `Latn` |  |  |
 | **`gu`** <br/> [`guj`](http://www.ethnologue.com/language/guj) | **[Gujarati](http://en.wikipedia.org/wiki/Gujarati_language)** <br/> **ગુજરાતી** | Indo-European | `Gujr` |  |  |
@@ -46,7 +46,7 @@
 | **`hi`** <br/> [`hin`](http://www.ethnologue.com/language/hin) | **[Hindi](http://en.wikipedia.org/wiki/Hindi_language)** <br/> **हिन्दी** | Indo-European | `Deva` |  |  |
 | **`hmn`** <br/> [`hmn`](http://www.ethnologue.com/language/hmn) | **[Hmong](http://en.wikipedia.org/wiki/Hmong_language)** <br/> **Hmoob** | Hmong-Mien | `Latn` |  |  |
 | **`hr`** <br/> [`hrv`](http://www.ethnologue.com/language/hrv) | **[Croatian](http://en.wikipedia.org/wiki/Croatian_language)** <br/> **Hrvatski** | Indo-European | `Latn` |  |  |
-| **`ht`** <br/> [`hat`](http://www.ethnologue.com/language/hat) | **[Haitian Creole](http://en.wikipedia.org/wiki/Haitian_language)** <br/> **Kreyòl Ayisyen** | Indo-European | `Latn` |  |  |
+| **`ht`** <br/> [`hat`](http://www.ethnologue.com/language/hat) | **[Haitian Creole](http://en.wikipedia.org/wiki/Haitian_Creole)** <br/> **Kreyòl Ayisyen** | Indo-European | `Latn` |  |  |
 | **`hu`** <br/> [`hun`](http://www.ethnologue.com/language/hun) | **[Hungarian](http://en.wikipedia.org/wiki/Hungarian_language)** <br/> **Magyar** | Uralic | `Latn` |  |  |
 | **`hy`** <br/> [`hye`](http://www.ethnologue.com/language/hye) | **[Armenian](http://en.wikipedia.org/wiki/Armenian_language)** <br/> **Հայերեն** | Indo-European | `Armn` |  |  |
 | **`id`** <br/> [`ind`](http://www.ethnologue.com/language/ind) | **[Indonesian](http://en.wikipedia.org/wiki/Indonesian_language)** <br/> **Bahasa Indonesia** | Austronesian | `Latn` |  |  |
@@ -124,6 +124,6 @@
 | **`xh`** <br/> [`xho`](http://www.ethnologue.com/language/xho) | **[Xhosa](http://en.wikipedia.org/wiki/Xhosa_language)** <br/> **isiXhosa** | Atlantic-Congo | `Latn` |  |  |
 | **`yi`** <br/> [`yid`](http://www.ethnologue.com/language/yid) | **[Yiddish](http://en.wikipedia.org/wiki/Yiddish_language)** <br/> **ייִדיש** | Indo-European | `Hebr` | ✓ |  |
 | **`yo`** <br/> [`yor`](http://www.ethnologue.com/language/yor) | **[Yoruba](http://en.wikipedia.org/wiki/Yoruba_language)** <br/> **Yorùbá** | Atlantic-Congo | `Latn` |  |  |
-| **`zh-CN`** <br/> [`zho`](http://www.ethnologue.com/language/zho) | **[Chinese Simplified](http://en.wikipedia.org/wiki/Chinese_language)** <br/> **简体中文** | Sino-Tibetan | `Hans` |  | ✓ |
-| **`zh-TW`** <br/> [`zho`](http://www.ethnologue.com/language/zho) | **[Chinese Traditional](http://en.wikipedia.org/wiki/Chinese_language)** <br/> **正體中文** | Sino-Tibetan | `Hant` |  | ✓ |
+| **`zh-CN`** <br/> [`zho`](http://www.ethnologue.com/language/zho) | **[Chinese Simplified](http://en.wikipedia.org/wiki/Chinese_Simplified)** <br/> **简体中文** | Sino-Tibetan | `Hans` |  | ✓ |
+| **`zh-TW`** <br/> [`zho`](http://www.ethnologue.com/language/zho) | **[Chinese Traditional](http://en.wikipedia.org/wiki/Chinese_Traditional)** <br/> **正體中文** | Sino-Tibetan | `Hant` |  | ✓ |
 | **`zu`** <br/> [`zul`](http://www.ethnologue.com/language/zul) | **[Zulu](http://en.wikipedia.org/wiki/Zulu_language)** <br/> **isiZulu** | Atlantic-Congo | `Latn` |  |  |
