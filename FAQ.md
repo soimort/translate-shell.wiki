@@ -12,11 +12,11 @@ Of course you did. The default behavior is to await standard input, unless the p
 
 If you have already given input to the program but it took too long to respond, check your network status.
 
-(As of today, China is blocking all Google services through its national firewall system. You may use the `-proxy` option to specify an HTTP proxy or call Translate Shell with a SOCKS proxy using [proxychains](https://github.com/rofl0r/proxychains-ng).)
+(As of today, China is blocking all Google services through its national firewall system. You may use the `-proxy` option or set the environment variable `HTTP_PROXY` to specify an HTTP proxy, or call Translate Shell using [proxychains](https://github.com/rofl0r/proxychains-ng).)
 
 #### I got an empty output. Should I report an issue to you?
 
-Please don't.
+In principle, please don't.
 
 In most cases, empty output is caused by network issues, which can be very hard to reproduce and diagnose on other networks/machines. There is also a possibility that your IP range has been blocked temporarily. Please try with different networks/IP addresses if you encounter this issue.
 
