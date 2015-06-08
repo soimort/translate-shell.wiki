@@ -108,7 +108,7 @@
 | **`ta`** <br/> [`tam`](http://www.ethnologue.com/language/tam) | **[Tamil](http://en.wikipedia.org/wiki/Tamil_language)** <br/> **தமிழ்** | Dravidian | `Taml` |  |  |
 | **`te`** <br/> [`tel`](http://www.ethnologue.com/language/tel) | **[Telugu](http://en.wikipedia.org/wiki/Telugu_language)** <br/> **తెలుగు** | Dravidian | `Telu` |  |  |
 | **`tg`** <br/> [`tgk`](http://www.ethnologue.com/language/tgk) | **[Tajik](http://en.wikipedia.org/wiki/Tajik_language)** <br/> **Тоҷикӣ** | Indo-European | `Cyrl` |  |  |
-| **`th`** <br/> [`tha`](http://www.ethnologue.com/language/tha) | **[Thai](http://en.wikipedia.org/wiki/Thai_language)** <br/> **ไทย** | Tai–Kadai | `Thai` |  |  |
+| **`th`** <br/> [`tha`](http://www.ethnologue.com/language/tha) | **[Thai](http://en.wikipedia.org/wiki/Thai_language)** <br/> **ไทย** | Tai-Kadai | `Thai` |  |  |
 | **`ti`** <br/> [`tir`](http://www.ethnologue.com/language/tir) | **[Tigrinya](http://en.wikipedia.org/wiki/Tigrinya_language)** <br/> **ትግርኛ** | Afro-Asiatic | `Ethi` |  |  |
 | **`tk`** <br/> [`tuk`](http://www.ethnologue.com/language/tuk) | **[Turkmen](http://en.wikipedia.org/wiki/Turkmen_language)** <br/> **Türkmen** | Turkic | `Latn` |  |  |
 | **`tl`** <br/> [`tgl`](http://www.ethnologue.com/language/tgl) | **[Filipino](http://en.wikipedia.org/wiki/Filipino_language)** <br/> **Tagalog** | Austronesian | `Latn` |  |  |
