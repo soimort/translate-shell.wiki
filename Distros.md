@@ -20,3 +20,9 @@ Available in the [Arch User Repository](https://aur.archlinux.org/packages/trans
     $ cower -d translate-shell
     $ cd translate-shell/
     $ makepkg -si
+
+## Mac OS X via MacPorts
+
+Available in MacPorts Ports collection:
+
+    $ sudo port install translate-shell
