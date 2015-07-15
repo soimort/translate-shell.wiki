@@ -1,9 +1,14 @@
-This bash script:
-#!/usr/bin/env bash
-notify-send -u critical "$(xsel -o)" "$(/home/user/myDocs/sw/translate-shell/build/trans -b :uk $(xsel -o))"
+I'm using Translate-shell to send translation to the System Notification popup message.
 
-allows to send selected text and translation to system notification popup bar. 
-I have used openbox rc.xml to create keybinding for this script:
+
+    #!/usr/bin/env bash
+    notify-send -u critical "$(xsel -o)" "$(/home/user/myDocs/sw/translate-shell/build/trans -b :uk $(xsel -o))"
+
+
+This bash script allows to send selected text and translation to system notification popup bar. 
+I have used openbox rc.xml to create keybinding for this script
+
+
     <keybind key="A-5">
       <action name="Execute">
         <startupnotify>
@@ -13,6 +18,8 @@ I have used openbox rc.xml to create keybinding for this script:
         <command>/usr/bin/seltr</command>
       </action>
     </keybind>
+
+
 
 BR,
 Oleksandr
