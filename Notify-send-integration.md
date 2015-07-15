@@ -1,4 +1,4 @@
-I'm using Translate-shell to send translation to the System Notification popup message.
+I'm using Translate-shell to send translation to Debian Openbox System Notification popup message (libnotify-bin and xsel debian packages used) 
 
 
     #!/usr/bin/env bash
