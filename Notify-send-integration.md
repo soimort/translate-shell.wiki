@@ -5,8 +5,8 @@ I'm using Translate-shell to send translation to Debian Openbox System Notificat
     notify-send -u critical "$(xsel -o)" "$(/home/user/myDocs/sw/translate-shell/build/trans -b :uk $(xsel -o))"
 
 
-This bash script allows to send selected text and translation to system notification popup bar. 
-I have used openbox rc.xml to create keybinding for this script
+Above listed bash script allows to send selected text and translation to system notification popup bar. 
+I have used openbox rc.xml to create keybinding to this script
 
 
     <keybind key="A-5">
@@ -20,6 +20,8 @@ I have used openbox rc.xml to create keybinding for this script
     </keybind>
 
 
+
+Another idea is to send selected text and translation to the customer dictionary file for future review and integration to "Flash Cards".
 
 BR,
 Oleksandr
