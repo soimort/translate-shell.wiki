@@ -13,6 +13,12 @@ Available in Debian Unstable:
 
     $ apt-get install translate-shell
 
+## Mageia
+
+Available in official repositories:
+
+    # urpmi translate-shell
+
 ## Arch Linux
 
 Available in the [Arch User Repository](https://aur.archlinux.org/packages/translate-shell/):
