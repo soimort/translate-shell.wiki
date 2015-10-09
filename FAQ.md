@@ -28,6 +28,10 @@ There is a limitation on the length of each translation. As a general suggestion
 
 Translate Shell uses ANSI escape sequences to render colors and other fancy effects for display. You can disable them easily by using the option `-no-ansi`, specifying theme as none `-theme=none`, or faking to the program that your terminal is of dumb type `TERM=dumb trans`.
 
+#### I got an error message like `rev: stdin: Invalid or incomplete multibyte or wide character`.
+
+Please install the [FriBidi](http://fribidi.org/) package.
+
 #### What is the "home language"?
 
 By default, home language is set to the language of your current locale (i.e. environment variable `LANGUAGE`, `LC_ALL` or `LANG`). It will affect the display in verbose mode. If you are comfortable with your current locale (for example, `en_US.UTF-8`), just leave it as it is.
