@@ -100,4 +100,10 @@ Italiano> :de mondo
 Welt
 ```
 
+Use the **`:engine`** command to switch the translation engine:
+
+```
+> :engine bing
+```
+
 Lastly, the **`:quit`** (**`:q`**) command is for you to quit the REPL elegantly.
