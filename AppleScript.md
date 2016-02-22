@@ -15,3 +15,5 @@ set theText to "Das ist super!"
 set theTranslation to (do shell script "export PATH=\"/usr/local/bin:$PATH\";/usr/local/bin/trans -b :en " & quoted form of theText)
 theTranslation
 ```
+
+**Note**: if you don't want to export the path, AppleScript will also work if you create a **symlink** to the **gawk** binary in **/usr/bin**.
