@@ -9,6 +9,7 @@ The following pages demonstrate the advanced usage of **Translate Shell**:
 * **[Text Editor Integration](https://github.com/soimort/translate-shell/wiki/Text-Editor-Integration)**
 * **[Configuration](https://github.com/soimort/translate-shell/wiki/Configuration)**
 * **[Themes](https://github.com/soimort/translate-shell/wiki/Themes)**
+* **[AppleScript](https://github.com/soimort/translate-shell/wiki/AppleScript)**
 
 Find out whether your Linux distribution has included **Translate Shell** in its official repository. If not, contribute one:
 
