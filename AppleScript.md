@@ -2,8 +2,16 @@
 
 It is important to note that AppleScript uses the **Bourne Shell** (sh), not zsh or bash, which means that the **trans** command will not work out of the box. Exporting the path before the trans command can be a remedy.
 
-**Example**: In the following AppleScript example trans is run from an AppleScript and will translate a given text (**theText**) into English:
+**Example 1**: in the following AppleScript example trans is run from an AppleScript and will translate a given text (**theText**) into English:
 
 ```
 do shell script "export PATH=\"/usr/local/bin:$PATH\";/usr/local/bin/trans -b :en " & quoted form of theText
+```
+
+**Example 2**: three lines of AppleScript code for direct testing in **ScriptEditor**:
+
+```
+set theText to "Das ist super!"
+set theTranslation to (do shell script "export PATH=\"/usr/local/bin:$PATH\";/usr/local/bin/trans -b :en " & quoted form of theText)
+theTranslation
 ```
