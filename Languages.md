@@ -1,10 +1,11 @@
-*Generated from the source code of Translate Shell 0.9.3.*
+*Generated from the source code of Translate Shell 0.9.3.1.*
 
 *Version: [English](https://github.com/soimort/translate-shell/wiki/Languages) | [Chinese Simplified](https://github.com/soimort/translate-shell/wiki/Languages-%28%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87%29)*
 
 | Code | Name | Family | [Writing system](https://github.com/soimort/translate-shell/wiki/Writing-Systems-and-Fonts) | Is [RTL](http://en.wikipedia.org/wiki/Right-to-left)? | Has dictionary? |
 | :--: | ---: | -----: | :------------: | :---------------------------------------------------: | :-------------: |
 | **`af`** <br/> [`afr`](http://www.ethnologue.com/language/afr) | **[Afrikaans](http://en.wikipedia.org/wiki/Afrikaans_language)** <br/> **Afrikaans** | Indo-European | `Latn` |  |  |
+| **`am`** <br/> [`amh`](http://www.ethnologue.com/language/amh) | **[Amharic](http://en.wikipedia.org/wiki/Amharic_language)** <br/> **አማርኛ** | Afro-Asiatic | `Ethi` |  |  |
 | **`ar`** <br/> [`ara`](http://www.ethnologue.com/language/ara) | **[Arabic](http://en.wikipedia.org/wiki/Arabic_language)** <br/> **العربية** | Afro-Asiatic | `Arab` | ✓ |  |
 | **`az`** <br/> [`aze`](http://www.ethnologue.com/language/aze) | **[Azerbaijani](http://en.wikipedia.org/wiki/Azerbaijani_language)** <br/> **Azərbaycanca** | Turkic | `Latn` |  |  |
 | **`be`** <br/> [`bel`](http://www.ethnologue.com/language/bel) | **[Belarusian](http://en.wikipedia.org/wiki/Belarusian_language)** <br/> **беларуская** | Indo-European | `Cyrl` |  |  |
@@ -13,6 +14,7 @@
 | **`bs`** <br/> [`bos`](http://www.ethnologue.com/language/bos) | **[Bosnian](http://en.wikipedia.org/wiki/Bosnian_language)** <br/> **Bosanski** | Indo-European | `Latn` |  |  |
 | **`ca`** <br/> [`cat`](http://www.ethnologue.com/language/cat) | **[Catalan](http://en.wikipedia.org/wiki/Catalan_language)** <br/> **Català** | Indo-European | `Latn` |  |  |
 | **`ceb`** <br/> [`ceb`](http://www.ethnologue.com/language/ceb) | **[Cebuano](http://en.wikipedia.org/wiki/Cebuano_language)** <br/> **Cebuano** | Austronesian | `Latn` |  |  |
+| **`co`** <br/> [`cos`](http://www.ethnologue.com/language/cos) | **[Corsican](http://en.wikipedia.org/wiki/Corsican_language)** <br/> **Corsu** | Indo-European | `Latn` |  |  |
 | **`cs`** <br/> [`ces`](http://www.ethnologue.com/language/ces) | **[Czech](http://en.wikipedia.org/wiki/Czech_language)** <br/> **Čeština** | Indo-European | `Latn` |  |  |
 | **`cy`** <br/> [`cym`](http://www.ethnologue.com/language/cym) | **[Welsh](http://en.wikipedia.org/wiki/Welsh_language)** <br/> **Cymraeg** | Indo-European | `Latn` |  |  |
 | **`da`** <br/> [`dan`](http://www.ethnologue.com/language/dan) | **[Danish](http://en.wikipedia.org/wiki/Danish_language)** <br/> **Dansk** | Indo-European | `Latn` |  |  |
@@ -26,10 +28,13 @@
 | **`fa`** <br/> [`fas`](http://www.ethnologue.com/language/fas) | **[Persian](http://en.wikipedia.org/wiki/Persian_language)** <br/> **فارسی** | Indo-European | `Arab` | ✓ |  |
 | **`fi`** <br/> [`fin`](http://www.ethnologue.com/language/fin) | **[Finnish](http://en.wikipedia.org/wiki/Finnish_language)** <br/> **Suomi** | Uralic | `Latn` |  |  |
 | **`fr`** <br/> [`fra`](http://www.ethnologue.com/language/fra) | **[French](http://en.wikipedia.org/wiki/French_language)** <br/> **Français** | Indo-European | `Latn` |  | ✓ |
+| **`fy`** <br/> [`fry`](http://www.ethnologue.com/language/fry) | **[Frisian](http://en.wikipedia.org/wiki/Frisian_language)** <br/> **Frysk** | Indo-European | `Latn` |  |  |
 | **`ga`** <br/> [`gle`](http://www.ethnologue.com/language/gle) | **[Irish](http://en.wikipedia.org/wiki/Irish_language)** <br/> **Gaeilge** | Indo-European | `Latn` |  |  |
+| **`gd`** <br/> [`gla`](http://www.ethnologue.com/language/gla) | **[Scots Gaelic](http://en.wikipedia.org/wiki/Scots_Gaelic)** <br/> **Gàidhlig** | Indo-European | `Latn` |  |  |
 | **`gl`** <br/> [`glg`](http://www.ethnologue.com/language/glg) | **[Galician](http://en.wikipedia.org/wiki/Galician_language)** <br/> **Galego** | Indo-European | `Latn` |  |  |
 | **`gu`** <br/> [`guj`](http://www.ethnologue.com/language/guj) | **[Gujarati](http://en.wikipedia.org/wiki/Gujarati_language)** <br/> **ગુજરાતી** | Indo-European | `Gujr` |  |  |
 | **`ha`** <br/> [`hau`](http://www.ethnologue.com/language/hau) | **[Hausa](http://en.wikipedia.org/wiki/Hausa_language)** <br/> **Hausa** | Afro-Asiatic | `Latn` |  |  |
+| **`haw`** <br/> [`haw`](http://www.ethnologue.com/language/haw) | **[Hawaiian](http://en.wikipedia.org/wiki/Hawaiian_language)** <br/> **ʻŌlelo Hawaiʻi** | Austronesian | `Latn` |  |  |
 | **`he`** <br/> [`heb`](http://www.ethnologue.com/language/heb) | **[Hebrew](http://en.wikipedia.org/wiki/Hebrew_language)** <br/> **עִבְרִית** | Afro-Asiatic | `Hebr` | ✓ |  |
 | **`hi`** <br/> [`hin`](http://www.ethnologue.com/language/hin) | **[Hindi](http://en.wikipedia.org/wiki/Hindi_language)** <br/> **हिन्दी** | Indo-European | `Deva` |  |  |
 | **`hmn`** <br/> [`hmn`](http://www.ethnologue.com/language/hmn) | **[Hmong](http://en.wikipedia.org/wiki/Hmong_language)** <br/> **Hmoob** | Hmong-Mien | `Latn` |  |  |
@@ -48,7 +53,10 @@
 | **`km`** <br/> [`khm`](http://www.ethnologue.com/language/khm) | **[Khmer](http://en.wikipedia.org/wiki/Khmer_language)** <br/> **ភាសាខ្មែរ** | Austroasiatic | `Khmr` |  |  |
 | **`kn`** <br/> [`kan`](http://www.ethnologue.com/language/kan) | **[Kannada](http://en.wikipedia.org/wiki/Kannada_language)** <br/> **ಕನ್ನಡ** | Dravidian | `Knda` |  |  |
 | **`ko`** <br/> [`kor`](http://www.ethnologue.com/language/kor) | **[Korean](http://en.wikipedia.org/wiki/Korean_language)** <br/> **한국어** | Koreanic | `Kore` |  | ✓ |
+| **`ku`** <br/> [`kur`](http://www.ethnologue.com/language/kur) | **[Kurdish](http://en.wikipedia.org/wiki/Kurdish_language)** <br/> **Kurdî** | Indo-European | `Latn` |  |  |
+| **`ky`** <br/> [`kir`](http://www.ethnologue.com/language/kir) | **[Kyrgyz](http://en.wikipedia.org/wiki/Kyrgyz_language)** <br/> **Кыргызча** | Turkic | `Cyrl` |  |  |
 | **`la`** <br/> [`lat`](http://www.ethnologue.com/language/lat) | **[Latin](http://en.wikipedia.org/wiki/Latin_language)** <br/> **Latina** | Indo-European | `Latn` |  |  |
+| **`lb`** <br/> [`ltz`](http://www.ethnologue.com/language/ltz) | **[Luxembourgish](http://en.wikipedia.org/wiki/Luxembourgish_language)** <br/> **Lëtzebuergesch** | Indo-European | `Latn` |  |  |
 | **`lo`** <br/> [`lao`](http://www.ethnologue.com/language/lao) | **[Lao](http://en.wikipedia.org/wiki/Lao_language)** <br/> **ລາວ** | Tai-Kadai | `Laoo` |  |  |
 | **`lt`** <br/> [`lit`](http://www.ethnologue.com/language/lit) | **[Lithuanian](http://en.wikipedia.org/wiki/Lithuanian_language)** <br/> **Lietuvių** | Indo-European | `Latn` |  |  |
 | **`lv`** <br/> [`lav`](http://www.ethnologue.com/language/lav) | **[Latvian](http://en.wikipedia.org/wiki/Latvian_language)** <br/> **Latviešu** | Indo-European | `Latn` |  |  |
@@ -69,12 +77,16 @@
 | **`otq`** <br/> [`otq`](http://www.ethnologue.com/language/otq) | **[Querétaro Otomi](http://en.wikipedia.org/wiki/Querétaro_Otomi)** <br/> **Hñąñho** | Oto-Manguean | `Latn` |  |  |
 | **`pa`** <br/> [`pan`](http://www.ethnologue.com/language/pan) | **[Punjabi](http://en.wikipedia.org/wiki/Punjabi_language)** <br/> **ਪੰਜਾਬੀ** | Indo-European | `Guru` |  |  |
 | **`pl`** <br/> [`pol`](http://www.ethnologue.com/language/pol) | **[Polish](http://en.wikipedia.org/wiki/Polish_language)** <br/> **Polski** | Indo-European | `Latn` |  |  |
+| **`ps`** <br/> [`pus`](http://www.ethnologue.com/language/pus) | **[Pashto](http://en.wikipedia.org/wiki/Pashto_language)** <br/> **پښتو** | Indo-European | `Arab` | ✓ |  |
 | **`pt`** <br/> [`por`](http://www.ethnologue.com/language/por) | **[Portuguese](http://en.wikipedia.org/wiki/Portuguese_language)** <br/> **Português** | Indo-European | `Latn` |  | ✓ |
 | **`ro`** <br/> [`ron`](http://www.ethnologue.com/language/ron) | **[Romanian](http://en.wikipedia.org/wiki/Romanian_language)** <br/> **Română** | Indo-European | `Latn` |  |  |
 | **`ru`** <br/> [`rus`](http://www.ethnologue.com/language/rus) | **[Russian](http://en.wikipedia.org/wiki/Russian_language)** <br/> **Русский** | Indo-European | `Cyrl` |  | ✓ |
+| **`sd`** <br/> [`snd`](http://www.ethnologue.com/language/snd) | **[Sindhi](http://en.wikipedia.org/wiki/Sindhi_language)** <br/> **سنڌي** | Indo-European | `Arab` | ✓ |  |
 | **`si`** <br/> [`sin`](http://www.ethnologue.com/language/sin) | **[Sinhala](http://en.wikipedia.org/wiki/Sinhala_language)** <br/> **සිංහල** | Indo-European | `Sinh` |  |  |
 | **`sk`** <br/> [`slk`](http://www.ethnologue.com/language/slk) | **[Slovak](http://en.wikipedia.org/wiki/Slovak_language)** <br/> **Slovenčina** | Indo-European | `Latn` |  |  |
 | **`sl`** <br/> [`slv`](http://www.ethnologue.com/language/slv) | **[Slovenian](http://en.wikipedia.org/wiki/Slovenian_language)** <br/> **Slovenščina** | Indo-European | `Latn` |  |  |
+| **`sm`** <br/> [`smo`](http://www.ethnologue.com/language/smo) | **[Samoan](http://en.wikipedia.org/wiki/Samoan_language)** <br/> **Gagana Sāmoa** | Austronesian | `Latn` |  |  |
+| **`sn`** <br/> [`sna`](http://www.ethnologue.com/language/sna) | **[Shona](http://en.wikipedia.org/wiki/Shona_language)** <br/> **chiShona** | Atlantic-Congo | `Latn` |  |  |
 | **`so`** <br/> [`som`](http://www.ethnologue.com/language/som) | **[Somali](http://en.wikipedia.org/wiki/Somali_language)** <br/> **Soomaali** | Afro-Asiatic | `Latn` |  |  |
 | **`sq`** <br/> [`sqi`](http://www.ethnologue.com/language/sqi) | **[Albanian](http://en.wikipedia.org/wiki/Albanian_language)** <br/> **Shqip** | Indo-European | `Latn` |  |  |
 | **`sr-Cyrl`** <br/> [`srp`](http://www.ethnologue.com/language/srp) | **[Serbian (Cyrillic)](http://en.wikipedia.org/wiki/Serbian_language)** <br/> **српски** | Indo-European | `Cyrl` |  |  |
@@ -96,6 +108,7 @@
 | **`ur`** <br/> [`urd`](http://www.ethnologue.com/language/urd) | **[Urdu](http://en.wikipedia.org/wiki/Urdu_language)** <br/> **اُردُو** | Indo-European | `Arab` | ✓ |  |
 | **`uz`** <br/> [`uzb`](http://www.ethnologue.com/language/uzb) | **[Uzbek](http://en.wikipedia.org/wiki/Uzbek_language)** <br/> **Oʻzbek tili** | Turkic | `Latn` |  |  |
 | **`vi`** <br/> [`vie`](http://www.ethnologue.com/language/vie) | **[Vietnamese](http://en.wikipedia.org/wiki/Vietnamese_language)** <br/> **Tiếng Việt** | Austroasiatic | `Latn` |  |  |
+| **`xh`** <br/> [`xho`](http://www.ethnologue.com/language/xho) | **[Xhosa](http://en.wikipedia.org/wiki/Xhosa_language)** <br/> **isiXhosa** | Atlantic-Congo | `Latn` |  |  |
 | **`yi`** <br/> [`yid`](http://www.ethnologue.com/language/yid) | **[Yiddish](http://en.wikipedia.org/wiki/Yiddish_language)** <br/> **ייִדיש** | Indo-European | `Hebr` | ✓ |  |
 | **`yo`** <br/> [`yor`](http://www.ethnologue.com/language/yor) | **[Yoruba](http://en.wikipedia.org/wiki/Yoruba_language)** <br/> **Yorùbá** | Atlantic-Congo | `Latn` |  |  |
 | **`yua`** <br/> [`yua`](http://www.ethnologue.com/language/yua) | **[Yucatec Maya](http://en.wikipedia.org/wiki/Yucatec_Maya)** <br/> **Màaya T'àan** | Mayan | `Latn` |  |  |
