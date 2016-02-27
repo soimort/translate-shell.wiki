@@ -1,10 +1,11 @@
-*Generated from the source code of Translate Shell 0.9.3.*
+*Generated from the source code of Translate Shell 0.9.3.1.*
 
 *多语种版本: [英语](https://github.com/soimort/translate-shell/wiki/Languages) | [汉语 (简体中文)](https://github.com/soimort/translate-shell/wiki/Languages-%28%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87%29)*
 
 | 代码 | 语言 | 语系 | [文字](https://github.com/soimort/translate-shell/wiki/Writing-Systems-and-Fonts) | [右起书写](http://en.wikipedia.org/wiki/Right-to-left)? | 字典? |
 | :--: | ---: | -----: | :------------: | :---------------------------------------------------: | :-------------: |
 | **`af`** <br/> [`afr`](http://www.ethnologue.com/language/afr) | **[南非荷兰语 / 布尔语](http://en.wikipedia.org/wiki/Afrikaans_language)** <br/> **Afrikaans** | 印欧 | 拉丁字母 |  |  |
+| **`am`** <br/> [`amh`](http://www.ethnologue.com/language/amh) | **[阿姆哈拉语](http://en.wikipedia.org/wiki/Amharic_language)** <br/> **አማርኛ** | 亚非 | 吉兹字母 |  |  |
 | **`ar`** <br/> [`ara`](http://www.ethnologue.com/language/ara) | **[阿拉伯语](http://en.wikipedia.org/wiki/Arabic_language)** <br/> **العربية** | 亚非 | 阿拉伯文 | ✓ |  |
 | **`az`** <br/> [`aze`](http://www.ethnologue.com/language/aze) | **[阿塞拜疆语](http://en.wikipedia.org/wiki/Azerbaijani_language)** <br/> **Azərbaycanca** | 突厥 | 拉丁字母 |  |  |
 | **`be`** <br/> [`bel`](http://www.ethnologue.com/language/bel) | **[白俄罗斯语](http://en.wikipedia.org/wiki/Belarusian_language)** <br/> **беларуская** | 印欧 | 西里尔字母 |  |  |
@@ -13,6 +14,7 @@
 | **`bs`** <br/> [`bos`](http://www.ethnologue.com/language/bos) | **[波斯尼亚语](http://en.wikipedia.org/wiki/Bosnian_language)** <br/> **Bosanski** | 印欧 | 拉丁字母 |  |  |
 | **`ca`** <br/> [`cat`](http://www.ethnologue.com/language/cat) | **[加泰罗尼亚语](http://en.wikipedia.org/wiki/Catalan_language)** <br/> **Català** | 印欧 | 拉丁字母 |  |  |
 | **`ceb`** <br/> [`ceb`](http://www.ethnologue.com/language/ceb) | **[宿务语](http://en.wikipedia.org/wiki/Cebuano_language)** <br/> **Cebuano** | 南岛 | 拉丁字母 |  |  |
+| **`co`** <br/> [`cos`](http://www.ethnologue.com/language/cos) | **[科西嘉语](http://en.wikipedia.org/wiki/Corsican_language)** <br/> **Corsu** | 印欧 | 拉丁字母 |  |  |
 | **`cs`** <br/> [`ces`](http://www.ethnologue.com/language/ces) | **[捷克语](http://en.wikipedia.org/wiki/Czech_language)** <br/> **Čeština** | 印欧 | 拉丁字母 |  |  |
 | **`cy`** <br/> [`cym`](http://www.ethnologue.com/language/cym) | **[威尔士语](http://en.wikipedia.org/wiki/Welsh_language)** <br/> **Cymraeg** | 印欧 | 拉丁字母 |  |  |
 | **`da`** <br/> [`dan`](http://www.ethnologue.com/language/dan) | **[丹麦语](http://en.wikipedia.org/wiki/Danish_language)** <br/> **Dansk** | 印欧 | 拉丁字母 |  |  |
@@ -26,10 +28,13 @@
 | **`fa`** <br/> [`fas`](http://www.ethnologue.com/language/fas) | **[波斯语](http://en.wikipedia.org/wiki/Persian_language)** <br/> **فارسی** | 印欧 | 阿拉伯文 | ✓ |  |
 | **`fi`** <br/> [`fin`](http://www.ethnologue.com/language/fin) | **[芬兰语](http://en.wikipedia.org/wiki/Finnish_language)** <br/> **Suomi** | 乌拉尔 | 拉丁字母 |  |  |
 | **`fr`** <br/> [`fra`](http://www.ethnologue.com/language/fra) | **[法语](http://en.wikipedia.org/wiki/French_language)** <br/> **Français** | 印欧 | 拉丁字母 |  | ✓ |
+| **`fy`** <br/> [`fry`](http://www.ethnologue.com/language/fry) | **[西弗里斯语](http://en.wikipedia.org/wiki/Frisian_language)** <br/> **Frysk** | 印欧 | 拉丁字母 |  |  |
 | **`ga`** <br/> [`gle`](http://www.ethnologue.com/language/gle) | **[爱尔兰语](http://en.wikipedia.org/wiki/Irish_language)** <br/> **Gaeilge** | 印欧 | 拉丁字母 |  |  |
+| **`gd`** <br/> [`gla`](http://www.ethnologue.com/language/gla) | **[苏格兰盖尔语](http://en.wikipedia.org/wiki/Scots_Gaelic)** <br/> **Gàidhlig** | 印欧 | 拉丁字母 |  |  |
 | **`gl`** <br/> [`glg`](http://www.ethnologue.com/language/glg) | **[加利西亚语](http://en.wikipedia.org/wiki/Galician_language)** <br/> **Galego** | 印欧 | 拉丁字母 |  |  |
 | **`gu`** <br/> [`guj`](http://www.ethnologue.com/language/guj) | **[古吉拉特语](http://en.wikipedia.org/wiki/Gujarati_language)** <br/> **ગુજરાતી** | 印欧 | 古吉拉特文 |  |  |
 | **`ha`** <br/> [`hau`](http://www.ethnologue.com/language/hau) | **[豪萨语](http://en.wikipedia.org/wiki/Hausa_language)** <br/> **Hausa** | 亚非 | 拉丁字母 |  |  |
+| **`haw`** <br/> [`haw`](http://www.ethnologue.com/language/haw) | **[夏威夷语](http://en.wikipedia.org/wiki/Hawaiian_language)** <br/> **ʻŌlelo Hawaiʻi** | 南岛 | 拉丁字母 |  |  |
 | **`he`** <br/> [`heb`](http://www.ethnologue.com/language/heb) | **[希伯来语](http://en.wikipedia.org/wiki/Hebrew_language)** <br/> **עִבְרִית** | 亚非 | 希伯来文 | ✓ |  |
 | **`hi`** <br/> [`hin`](http://www.ethnologue.com/language/hin) | **[印地语](http://en.wikipedia.org/wiki/Hindi_language)** <br/> **हिन्दी** | 印欧 | 达罗毗荼文 |  |  |
 | **`hmn`** <br/> [`hmn`](http://www.ethnologue.com/language/hmn) | **[苗语](http://en.wikipedia.org/wiki/Hmong_language)** <br/> **Hmoob** | 苗瑶 | 拉丁字母 |  |  |
@@ -48,7 +53,10 @@
 | **`km`** <br/> [`khm`](http://www.ethnologue.com/language/khm) | **[高棉语](http://en.wikipedia.org/wiki/Khmer_language)** <br/> **ភាសាខ្មែរ** | 南亚 | 高棉文 |  |  |
 | **`kn`** <br/> [`kan`](http://www.ethnologue.com/language/kan) | **[卡纳达语](http://en.wikipedia.org/wiki/Kannada_language)** <br/> **ಕನ್ನಡ** | 达罗毗荼 | 卡纳达文 |  |  |
 | **`ko`** <br/> [`kor`](http://www.ethnologue.com/language/kor) | **[韩语 / 朝鲜语](http://en.wikipedia.org/wiki/Korean_language)** <br/> **한국어** | 朝鲜 | 韩文 (谚文+汉字) |  | ✓ |
+| **`ku`** <br/> [`kur`](http://www.ethnologue.com/language/kur) | **[库尔德语](http://en.wikipedia.org/wiki/Kurdish_language)** <br/> **Kurdî** | 印欧 | 拉丁字母 |  |  |
+| **`ky`** <br/> [`kir`](http://www.ethnologue.com/language/kir) | **[柯尔克孜语 / 吉尔吉斯语](http://en.wikipedia.org/wiki/Kyrgyz_language)** <br/> **Кыргызча** | 突厥 | 西里尔字母 |  |  |
 | **`la`** <br/> [`lat`](http://www.ethnologue.com/language/lat) | **[拉丁语](http://en.wikipedia.org/wiki/Latin_language)** <br/> **Latina** | 印欧 | 拉丁字母 |  |  |
+| **`lb`** <br/> [`ltz`](http://www.ethnologue.com/language/ltz) | **[卢森堡语](http://en.wikipedia.org/wiki/Luxembourgish_language)** <br/> **Lëtzebuergesch** | 印欧 | 拉丁字母 |  |  |
 | **`lo`** <br/> [`lao`](http://www.ethnologue.com/language/lao) | **[老挝语](http://en.wikipedia.org/wiki/Lao_language)** <br/> **ລາວ** | 壮侗 | 老挝文 |  |  |
 | **`lt`** <br/> [`lit`](http://www.ethnologue.com/language/lit) | **[立陶宛语](http://en.wikipedia.org/wiki/Lithuanian_language)** <br/> **Lietuvių** | 印欧 | 拉丁字母 |  |  |
 | **`lv`** <br/> [`lav`](http://www.ethnologue.com/language/lav) | **[拉脱维亚语](http://en.wikipedia.org/wiki/Latvian_language)** <br/> **Latviešu** | 印欧 | 拉丁字母 |  |  |
@@ -69,12 +77,16 @@
 | **`otq`** <br/> [`otq`](http://www.ethnologue.com/language/otq) | **[克雷塔罗奥托米语](http://en.wikipedia.org/wiki/Querétaro_Otomi)** <br/> **Hñąñho** | 欧托-曼格 | 拉丁字母 |  |  |
 | **`pa`** <br/> [`pan`](http://www.ethnologue.com/language/pan) | **[旁遮普语](http://en.wikipedia.org/wiki/Punjabi_language)** <br/> **ਪੰਜਾਬੀ** | 印欧 | 古木基文 |  |  |
 | **`pl`** <br/> [`pol`](http://www.ethnologue.com/language/pol) | **[波兰语](http://en.wikipedia.org/wiki/Polish_language)** <br/> **Polski** | 印欧 | 拉丁字母 |  |  |
+| **`ps`** <br/> [`pus`](http://www.ethnologue.com/language/pus) | **[普什图语](http://en.wikipedia.org/wiki/Pashto_language)** <br/> **پښتو** | 印欧 | 阿拉伯文 | ✓ |  |
 | **`pt`** <br/> [`por`](http://www.ethnologue.com/language/por) | **[葡萄牙语](http://en.wikipedia.org/wiki/Portuguese_language)** <br/> **Português** | 印欧 | 拉丁字母 |  | ✓ |
 | **`ro`** <br/> [`ron`](http://www.ethnologue.com/language/ron) | **[罗马尼亚语](http://en.wikipedia.org/wiki/Romanian_language)** <br/> **Română** | 印欧 | 拉丁字母 |  |  |
 | **`ru`** <br/> [`rus`](http://www.ethnologue.com/language/rus) | **[俄语](http://en.wikipedia.org/wiki/Russian_language)** <br/> **Русский** | 印欧 | 西里尔字母 |  | ✓ |
+| **`sd`** <br/> [`snd`](http://www.ethnologue.com/language/snd) | **[信德语](http://en.wikipedia.org/wiki/Sindhi_language)** <br/> **سنڌي** | 印欧 | 阿拉伯文 | ✓ |  |
 | **`si`** <br/> [`sin`](http://www.ethnologue.com/language/sin) | **[僧伽罗语](http://en.wikipedia.org/wiki/Sinhala_language)** <br/> **සිංහල** | 印欧 | 僧伽罗文 |  |  |
 | **`sk`** <br/> [`slk`](http://www.ethnologue.com/language/slk) | **[斯洛伐克语](http://en.wikipedia.org/wiki/Slovak_language)** <br/> **Slovenčina** | 印欧 | 拉丁字母 |  |  |
 | **`sl`** <br/> [`slv`](http://www.ethnologue.com/language/slv) | **[斯洛文尼亚语](http://en.wikipedia.org/wiki/Slovenian_language)** <br/> **Slovenščina** | 印欧 | 拉丁字母 |  |  |
+| **`sm`** <br/> [`smo`](http://www.ethnologue.com/language/smo) | **[萨摩亚语](http://en.wikipedia.org/wiki/Samoan_language)** <br/> **Gagana Sāmoa** | 南岛 | 拉丁字母 |  |  |
+| **`sn`** <br/> [`sna`](http://www.ethnologue.com/language/sna) | **[修纳语](http://en.wikipedia.org/wiki/Shona_language)** <br/> **chiShona** | 尼日尔-刚果 | 拉丁字母 |  |  |
 | **`so`** <br/> [`som`](http://www.ethnologue.com/language/som) | **[索马里语](http://en.wikipedia.org/wiki/Somali_language)** <br/> **Soomaali** | 亚非 | 拉丁字母 |  |  |
 | **`sq`** <br/> [`sqi`](http://www.ethnologue.com/language/sqi) | **[阿尔巴尼亚语](http://en.wikipedia.org/wiki/Albanian_language)** <br/> **Shqip** | 印欧 | 拉丁字母 |  |  |
 | **`sr-Cyrl`** <br/> [`srp`](http://www.ethnologue.com/language/srp) | **[塞尔维亚语 (西里尔字母)](http://en.wikipedia.org/wiki/Serbian_language)** <br/> **српски** | 印欧 | 西里尔字母 |  |  |
@@ -96,6 +108,7 @@
 | **`ur`** <br/> [`urd`](http://www.ethnologue.com/language/urd) | **[乌尔都语](http://en.wikipedia.org/wiki/Urdu_language)** <br/> **اُردُو** | 印欧 | 阿拉伯文 | ✓ |  |
 | **`uz`** <br/> [`uzb`](http://www.ethnologue.com/language/uzb) | **[乌兹别克语](http://en.wikipedia.org/wiki/Uzbek_language)** <br/> **Oʻzbek tili** | 突厥 | 拉丁字母 |  |  |
 | **`vi`** <br/> [`vie`](http://www.ethnologue.com/language/vie) | **[越南语](http://en.wikipedia.org/wiki/Vietnamese_language)** <br/> **Tiếng Việt** | 南亚 | 拉丁字母 |  |  |
+| **`xh`** <br/> [`xho`](http://www.ethnologue.com/language/xho) | **[科萨语](http://en.wikipedia.org/wiki/Xhosa_language)** <br/> **isiXhosa** | 尼日尔-刚果 | 拉丁字母 |  |  |
 | **`yi`** <br/> [`yid`](http://www.ethnologue.com/language/yid) | **[意第绪语](http://en.wikipedia.org/wiki/Yiddish_language)** <br/> **ייִדיש** | 印欧 | 希伯来文 | ✓ |  |
 | **`yo`** <br/> [`yor`](http://www.ethnologue.com/language/yor) | **[约鲁巴语](http://en.wikipedia.org/wiki/Yoruba_language)** <br/> **Yorùbá** | 尼日尔-刚果 | 拉丁字母 |  |  |
 | **`yua`** <br/> [`yua`](http://www.ethnologue.com/language/yua) | **[尤卡坦玛雅语](http://en.wikipedia.org/wiki/Yucatec_Maya)** <br/> **Màaya T'àan** | 玛雅 | 拉丁字母 |  |  |
