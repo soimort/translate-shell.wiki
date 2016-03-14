@@ -1,4 +1,4 @@
-Feel free to add to the list.
+Please feel free to add to this list :smile: 
 
 ## FreeBSD
 
@@ -18,6 +18,12 @@ Available in Debian Unstable and in Ubuntu 15.10 (Wily Werewolf):
 Available in official repositories:
 
     # urpmi translate-shell
+
+## Gentoo
+
+Available in official repositories:
+
+    # emerge --ask app-i18n/translate-shell
 
 ## Arch Linux
 
