@@ -31,7 +31,15 @@ Or simply (using yaourt):
 
     $ yaourt -S translate-shell
 
-## Mac OS X via MacPorts
+## OS X
+
+### Homebrew
+
+Available as a Homebrew formula:
+
+    $ brew install translate-shell
+
+### MacPorts
 
 Available in MacPorts Ports collection:
 
