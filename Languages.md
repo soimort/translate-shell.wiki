@@ -1,4 +1,4 @@
-*Generated from the source code of Translate Shell 0.9.3.1.*
+*Generated from the source code of Translate Shell 0.9.4.*
 
 *Version: [English](https://github.com/soimort/translate-shell/wiki/Languages) | [Chinese Simplified](https://github.com/soimort/translate-shell/wiki/Languages-%28%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87%29)*
 
@@ -104,6 +104,7 @@
 | **`tlh-Qaak`** <br/> [`tlh`](http://www.ethnologue.com/language/tlh) | **[Klingon (pIqaD)](http://en.wikipedia.org/wiki/Klingon_language)** <br/> ** ** | Artificial Language | `Piqd` |  |  |
 | **`tr`** <br/> [`tur`](http://www.ethnologue.com/language/tur) | **[Turkish](http://en.wikipedia.org/wiki/Turkish_language)** <br/> **Türkçe** | Turkic | `Latn` |  |  |
 | **`tt`** <br/> [`tat`](http://www.ethnologue.com/language/tat) | **[Tatar](http://en.wikipedia.org/wiki/Tatar_language)** <br/> **татарча** | Turkic | `Cyrl` |  |  |
+| **`udm`** <br/> [`udm`](http://www.ethnologue.com/language/udm) | **[Udmurt](http://en.wikipedia.org/wiki/Udmurt_language)** <br/> **удмурт** | Uralic | `Cyrl` |  |  |
 | **`uk`** <br/> [`ukr`](http://www.ethnologue.com/language/ukr) | **[Ukrainian](http://en.wikipedia.org/wiki/Ukrainian_language)** <br/> **Українська** | Indo-European | `Cyrl` |  |  |
 | **`ur`** <br/> [`urd`](http://www.ethnologue.com/language/urd) | **[Urdu](http://en.wikipedia.org/wiki/Urdu_language)** <br/> **اُردُو** | Indo-European | `Arab` | ✓ |  |
 | **`uz`** <br/> [`uzb`](http://www.ethnologue.com/language/uzb) | **[Uzbek](http://en.wikipedia.org/wiki/Uzbek_language)** <br/> **Oʻzbek tili** | Turkic | `Latn` |  |  |

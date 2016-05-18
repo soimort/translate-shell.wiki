@@ -1,4 +1,4 @@
-*Generated from the source code of Translate Shell 0.9.3.1.*
+*Generated from the source code of Translate Shell 0.9.4.*
 
 *多语种版本: [英语](https://github.com/soimort/translate-shell/wiki/Languages) | [汉语 (简体中文)](https://github.com/soimort/translate-shell/wiki/Languages-%28%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87%29)*
 
@@ -104,6 +104,7 @@
 | **`tlh-Qaak`** <br/> [`tlh`](http://www.ethnologue.com/language/tlh) | **[克林贡语 (克林贡字母)](http://en.wikipedia.org/wiki/Klingon_language)** <br/> ** ** | 人造语言 | 克林贡字母 |  |  |
 | **`tr`** <br/> [`tur`](http://www.ethnologue.com/language/tur) | **[土耳其语](http://en.wikipedia.org/wiki/Turkish_language)** <br/> **Türkçe** | 突厥 | 拉丁字母 |  |  |
 | **`tt`** <br/> [`tat`](http://www.ethnologue.com/language/tat) | **[鞑靼语](http://en.wikipedia.org/wiki/Tatar_language)** <br/> **татарча** | 突厥 | 西里尔字母 |  |  |
+| **`udm`** <br/> [`udm`](http://www.ethnologue.com/language/udm) | **[乌德穆尔特语](http://en.wikipedia.org/wiki/Udmurt_language)** <br/> **удмурт** | 乌拉尔 | 西里尔字母 |  |  |
 | **`uk`** <br/> [`ukr`](http://www.ethnologue.com/language/ukr) | **[乌克兰语](http://en.wikipedia.org/wiki/Ukrainian_language)** <br/> **Українська** | 印欧 | 西里尔字母 |  |  |
 | **`ur`** <br/> [`urd`](http://www.ethnologue.com/language/urd) | **[乌尔都语](http://en.wikipedia.org/wiki/Urdu_language)** <br/> **اُردُو** | 印欧 | 阿拉伯文 | ✓ |  |
 | **`uz`** <br/> [`uzb`](http://www.ethnologue.com/language/uzb) | **[乌兹别克语](http://en.wikipedia.org/wiki/Uzbek_language)** <br/> **Oʻzbek tili** | 突厥 | 拉丁字母 |  |  |
