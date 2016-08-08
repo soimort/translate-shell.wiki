@@ -20,7 +20,7 @@ A sample `init.trans` file:
 
 Another sample:
 
-(using verbose mode, not showing original text, using 2-space indentation, viewing in a terminal pager, English as home language, translating to German and French, with a customized user-agent string)
+(using verbose mode, not showing original text, using 2-space indentation, viewing in a terminal pager, English as home language, translating to German and French via [Bing Translator](https://www.bing.com/translator) with a customized user-agent string)
 
 ```clj
 {
@@ -31,6 +31,7 @@ Another sample:
  :view            true
  :hl              "en"
  :tl              ["de" "fr"]
+ :engine          "bing"
  :user-agent      "Mozilla/5.0 (X11; Linux x86_64; rv:33.0) Gecko/20100101 Firefox/33.0"
 }
 ```
