@@ -19,7 +19,7 @@ $ trans -e bing "Why not test this thing" -sp -n IN
 Reference:
 
 | Target language | Supported variants |
-| -- | -- |
+| --------------- | ------------------ |
 | `en` | `US`, `GB` (UK), `IN` (India), `AU` (Australia), `CA` (Canada) |
 | `es` | `ES`, `MX` (Mexico) |
 | `pt` | `PT`, `BR` (Brazil) |
