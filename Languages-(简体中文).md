@@ -1,4 +1,4 @@
-*Generated from the source code of Translate Shell 0.9.4.*
+*Generated from the source code of Translate Shell 0.9.5.*
 
 *多语种版本: [英语](https://github.com/soimort/translate-shell/wiki/Languages) | [汉语 (简体中文)](https://github.com/soimort/translate-shell/wiki/Languages-%28%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87%29)*
 
@@ -27,6 +27,7 @@
 | **`eu`** <br/> [`eus`](http://www.ethnologue.com/language/eus) | **[巴斯克语](http://en.wikipedia.org/wiki/Basque_language)** <br/> **Euskara** | 孤立语言 | 拉丁字母 |  |  |
 | **`fa`** <br/> [`fas`](http://www.ethnologue.com/language/fas) | **[波斯语](http://en.wikipedia.org/wiki/Persian_language)** <br/> **فارسی** | 印欧 | 阿拉伯文 | ✓ |  |
 | **`fi`** <br/> [`fin`](http://www.ethnologue.com/language/fin) | **[芬兰语](http://en.wikipedia.org/wiki/Finnish_language)** <br/> **Suomi** | 乌拉尔 | 拉丁字母 |  |  |
+| **`fj`** <br/> [`fij`](http://www.ethnologue.com/language/fij) | **[斐济语](http://en.wikipedia.org/wiki/Fijian_language)** <br/> **Vosa Vakaviti** | 南岛 | 拉丁字母 |  |  |
 | **`fr`** <br/> [`fra`](http://www.ethnologue.com/language/fra) | **[法语](http://en.wikipedia.org/wiki/French_language)** <br/> **Français** | 印欧 | 拉丁字母 |  | ✓ |
 | **`fy`** <br/> [`fry`](http://www.ethnologue.com/language/fry) | **[西弗里斯语](http://en.wikipedia.org/wiki/Frisian_language)** <br/> **Frysk** | 印欧 | 拉丁字母 |  |  |
 | **`ga`** <br/> [`gle`](http://www.ethnologue.com/language/gle) | **[爱尔兰语](http://en.wikipedia.org/wiki/Irish_language)** <br/> **Gaeilge** | 印欧 | 拉丁字母 |  |  |
@@ -102,8 +103,10 @@
 | **`tl`** <br/> [`tgl`](http://www.ethnologue.com/language/tgl) | **[菲律宾语 / 他加禄语](http://en.wikipedia.org/wiki/Filipino_language)** <br/> **Tagalog** | 南岛 | 拉丁字母 |  |  |
 | **`tlh`** <br/> [`tlh`](http://www.ethnologue.com/language/tlh) | **[克林贡语 (拉丁字母)](http://en.wikipedia.org/wiki/Klingon_language)** <br/> **tlhIngan Hol** | 人造语言 | 拉丁字母 |  |  |
 | **`tlh-Qaak`** <br/> [`tlh`](http://www.ethnologue.com/language/tlh) | **[克林贡语 (克林贡字母)](http://en.wikipedia.org/wiki/Klingon_language)** <br/> ** ** | 人造语言 | 克林贡字母 |  |  |
+| **`to`** <br/> [`ton`](http://www.ethnologue.com/language/ton) | **[汤加语](http://en.wikipedia.org/wiki/Tongan_language)** <br/> **Lea faka-Tonga** | 南岛 | 拉丁字母 |  |  |
 | **`tr`** <br/> [`tur`](http://www.ethnologue.com/language/tur) | **[土耳其语](http://en.wikipedia.org/wiki/Turkish_language)** <br/> **Türkçe** | 突厥 | 拉丁字母 |  |  |
 | **`tt`** <br/> [`tat`](http://www.ethnologue.com/language/tat) | **[鞑靼语](http://en.wikipedia.org/wiki/Tatar_language)** <br/> **татарча** | 突厥 | 西里尔字母 |  |  |
+| **`ty`** <br/> [`tah`](http://www.ethnologue.com/language/tah) | **[塔希提语](http://en.wikipedia.org/wiki/Tahitian_language)** <br/> **Reo Tahiti** | 南岛 | 拉丁字母 |  |  |
 | **`udm`** <br/> [`udm`](http://www.ethnologue.com/language/udm) | **[乌德穆尔特语](http://en.wikipedia.org/wiki/Udmurt_language)** <br/> **удмурт** | 乌拉尔 | 西里尔字母 |  |  |
 | **`uk`** <br/> [`ukr`](http://www.ethnologue.com/language/ukr) | **[乌克兰语](http://en.wikipedia.org/wiki/Ukrainian_language)** <br/> **Українська** | 印欧 | 西里尔字母 |  |  |
 | **`ur`** <br/> [`urd`](http://www.ethnologue.com/language/urd) | **[乌尔都语](http://en.wikipedia.org/wiki/Urdu_language)** <br/> **اُردُو** | 印欧 | 阿拉伯文 | ✓ |  |
@@ -113,6 +116,7 @@
 | **`yi`** <br/> [`yid`](http://www.ethnologue.com/language/yid) | **[意第绪语](http://en.wikipedia.org/wiki/Yiddish_language)** <br/> **ייִדיש** | 印欧 | 希伯来文 | ✓ |  |
 | **`yo`** <br/> [`yor`](http://www.ethnologue.com/language/yor) | **[约鲁巴语](http://en.wikipedia.org/wiki/Yoruba_language)** <br/> **Yorùbá** | 尼日尔-刚果 | 拉丁字母 |  |  |
 | **`yua`** <br/> [`yua`](http://www.ethnologue.com/language/yua) | **[尤卡坦玛雅语](http://en.wikipedia.org/wiki/Yucatec_Maya)** <br/> **Màaya T'àan** | 玛雅 | 拉丁字母 |  |  |
+| **`yue`** <br/> [`yue`](http://www.ethnologue.com/language/yue) | **[粤语](http://en.wikipedia.org/wiki/Cantonese_language)** <br/> **粵語** | 汉藏 | 繁体汉字 |  |  |
 | **`zh-CN`** <br/> [`zho`](http://www.ethnologue.com/language/zho) | **[汉语 (简体中文)](http://en.wikipedia.org/wiki/Chinese_Simplified)** <br/> **简体中文** | 汉藏 | 简体汉字 |  | ✓ |
 | **`zh-TW`** <br/> [`zho`](http://www.ethnologue.com/language/zho) | **[汉语 (繁体中文)](http://en.wikipedia.org/wiki/Chinese_Traditional)** <br/> **正體中文** | 汉藏 | 繁体汉字 |  | ✓ |
 | **`zu`** <br/> [`zul`](http://www.ethnologue.com/language/zul) | **[祖鲁语](http://en.wikipedia.org/wiki/Zulu_language)** <br/> **isiZulu** | 尼日尔-刚果 | 拉丁字母 |  |  |

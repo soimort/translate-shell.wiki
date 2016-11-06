@@ -1,4 +1,4 @@
-*Generated from the source code of Translate Shell 0.9.4.*
+*Generated from the source code of Translate Shell 0.9.5.*
 
 *Version: [English](https://github.com/soimort/translate-shell/wiki/Languages) | [Chinese Simplified](https://github.com/soimort/translate-shell/wiki/Languages-%28%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87%29)*
 
@@ -27,6 +27,7 @@
 | **`eu`** <br/> [`eus`](http://www.ethnologue.com/language/eus) | **[Basque](http://en.wikipedia.org/wiki/Basque_language)** <br/> **Euskara** | Language Isolate | `Latn` |  |  |
 | **`fa`** <br/> [`fas`](http://www.ethnologue.com/language/fas) | **[Persian](http://en.wikipedia.org/wiki/Persian_language)** <br/> **فارسی** | Indo-European | `Arab` | ✓ |  |
 | **`fi`** <br/> [`fin`](http://www.ethnologue.com/language/fin) | **[Finnish](http://en.wikipedia.org/wiki/Finnish_language)** <br/> **Suomi** | Uralic | `Latn` |  |  |
+| **`fj`** <br/> [`fij`](http://www.ethnologue.com/language/fij) | **[Fijian](http://en.wikipedia.org/wiki/Fijian_language)** <br/> **Vosa Vakaviti** | Austronesian | `Latn` |  |  |
 | **`fr`** <br/> [`fra`](http://www.ethnologue.com/language/fra) | **[French](http://en.wikipedia.org/wiki/French_language)** <br/> **Français** | Indo-European | `Latn` |  | ✓ |
 | **`fy`** <br/> [`fry`](http://www.ethnologue.com/language/fry) | **[Frisian](http://en.wikipedia.org/wiki/Frisian_language)** <br/> **Frysk** | Indo-European | `Latn` |  |  |
 | **`ga`** <br/> [`gle`](http://www.ethnologue.com/language/gle) | **[Irish](http://en.wikipedia.org/wiki/Irish_language)** <br/> **Gaeilge** | Indo-European | `Latn` |  |  |
@@ -102,8 +103,10 @@
 | **`tl`** <br/> [`tgl`](http://www.ethnologue.com/language/tgl) | **[Filipino](http://en.wikipedia.org/wiki/Filipino_language)** <br/> **Tagalog** | Austronesian | `Latn` |  |  |
 | **`tlh`** <br/> [`tlh`](http://www.ethnologue.com/language/tlh) | **[Klingon](http://en.wikipedia.org/wiki/Klingon_language)** <br/> **tlhIngan Hol** | Artificial Language | `Latn` |  |  |
 | **`tlh-Qaak`** <br/> [`tlh`](http://www.ethnologue.com/language/tlh) | **[Klingon (pIqaD)](http://en.wikipedia.org/wiki/Klingon_language)** <br/> ** ** | Artificial Language | `Piqd` |  |  |
+| **`to`** <br/> [`ton`](http://www.ethnologue.com/language/ton) | **[Tongan](http://en.wikipedia.org/wiki/Tongan_language)** <br/> **Lea faka-Tonga** | Austronesian | `Latn` |  |  |
 | **`tr`** <br/> [`tur`](http://www.ethnologue.com/language/tur) | **[Turkish](http://en.wikipedia.org/wiki/Turkish_language)** <br/> **Türkçe** | Turkic | `Latn` |  |  |
 | **`tt`** <br/> [`tat`](http://www.ethnologue.com/language/tat) | **[Tatar](http://en.wikipedia.org/wiki/Tatar_language)** <br/> **татарча** | Turkic | `Cyrl` |  |  |
+| **`ty`** <br/> [`tah`](http://www.ethnologue.com/language/tah) | **[Tahitian](http://en.wikipedia.org/wiki/Tahitian_language)** <br/> **Reo Tahiti** | Austronesian | `Latn` |  |  |
 | **`udm`** <br/> [`udm`](http://www.ethnologue.com/language/udm) | **[Udmurt](http://en.wikipedia.org/wiki/Udmurt_language)** <br/> **удмурт** | Uralic | `Cyrl` |  |  |
 | **`uk`** <br/> [`ukr`](http://www.ethnologue.com/language/ukr) | **[Ukrainian](http://en.wikipedia.org/wiki/Ukrainian_language)** <br/> **Українська** | Indo-European | `Cyrl` |  |  |
 | **`ur`** <br/> [`urd`](http://www.ethnologue.com/language/urd) | **[Urdu](http://en.wikipedia.org/wiki/Urdu_language)** <br/> **اُردُو** | Indo-European | `Arab` | ✓ |  |
@@ -113,6 +116,7 @@
 | **`yi`** <br/> [`yid`](http://www.ethnologue.com/language/yid) | **[Yiddish](http://en.wikipedia.org/wiki/Yiddish_language)** <br/> **ייִדיש** | Indo-European | `Hebr` | ✓ |  |
 | **`yo`** <br/> [`yor`](http://www.ethnologue.com/language/yor) | **[Yoruba](http://en.wikipedia.org/wiki/Yoruba_language)** <br/> **Yorùbá** | Atlantic-Congo | `Latn` |  |  |
 | **`yua`** <br/> [`yua`](http://www.ethnologue.com/language/yua) | **[Yucatec Maya](http://en.wikipedia.org/wiki/Yucatec_Maya)** <br/> **Màaya T'àan** | Mayan | `Latn` |  |  |
+| **`yue`** <br/> [`yue`](http://www.ethnologue.com/language/yue) | **[Cantonese](http://en.wikipedia.org/wiki/Cantonese_language)** <br/> **粵語** | Sino-Tibetan | `Hant` |  |  |
 | **`zh-CN`** <br/> [`zho`](http://www.ethnologue.com/language/zho) | **[Chinese Simplified](http://en.wikipedia.org/wiki/Chinese_Simplified)** <br/> **简体中文** | Sino-Tibetan | `Hans` |  | ✓ |
 | **`zh-TW`** <br/> [`zho`](http://www.ethnologue.com/language/zho) | **[Chinese Traditional](http://en.wikipedia.org/wiki/Chinese_Traditional)** <br/> **正體中文** | Sino-Tibetan | `Hant` |  | ✓ |
 | **`zu`** <br/> [`zul`](http://www.ethnologue.com/language/zul) | **[Zulu](http://en.wikipedia.org/wiki/Zulu_language)** <br/> **isiZulu** | Atlantic-Congo | `Latn` |  |  |
