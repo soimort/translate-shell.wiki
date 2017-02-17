@@ -9,9 +9,9 @@ Available in FreeBSD Ports collection:
 
 ## Debian / Ubuntu
 
-Available in Debian Unstable and in Ubuntu 15.10 (Wily Werewolf):
+Available in Debian (in Jessie and later) and in Ubuntu (in 15.10 Wily Werewolf and later):
 
-    $ apt-get install translate-shell
+    $ apt-get install translate-shell 
 
 ## Mageia
 
