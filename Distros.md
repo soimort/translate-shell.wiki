@@ -37,6 +37,12 @@ Or simply (using yaourt):
 
     $ yaourt -S translate-shell
 
+## Source Mage GNU/Linux
+
+Available in `test` grimoire:
+
+    # cast translate-shell
+
 ## OS X
 
 ### Homebrew
