@@ -1,4 +1,4 @@
-Please feel free to add to this list :smile: 
+Please feel free to add to this list :smile:
 
 ## FreeBSD
 
@@ -11,7 +11,7 @@ Available in FreeBSD Ports collection:
 
 Available in Debian (in Jessie and later) and in Ubuntu (in 15.10 Wily Werewolf and later):
 
-    $ apt-get install translate-shell 
+    $ apt-get install translate-shell
 
 ## Mageia
 
@@ -43,7 +43,7 @@ Available in `test` grimoire:
 
     # cast translate-shell
 
-## OS X
+## macOS
 
 ### Homebrew
 
