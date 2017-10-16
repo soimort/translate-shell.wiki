@@ -43,6 +43,10 @@ Available in `test` grimoire:
 
     # cast translate-shell
 
+## Fedora Linux
+
+    # dnf install translate-shell
+
 ## macOS
 
 ### Homebrew
