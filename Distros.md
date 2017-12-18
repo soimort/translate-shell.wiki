@@ -47,6 +47,10 @@ Available in `test` grimoire:
 
     # dnf install translate-shell
 
+## Solus
+
+    $ sudo eopkg install translate-shell
+
 ## macOS
 
 ### Homebrew
