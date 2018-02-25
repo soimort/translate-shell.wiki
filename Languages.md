@@ -1,4 +1,4 @@
-*Generated from the source code of Translate Shell 0.9.5.*
+*Generated from the source code of Translate Shell 0.9.6.6.*
 
 *Version: [English](https://github.com/soimort/translate-shell/wiki/Languages) | [Chinese Simplified](https://github.com/soimort/translate-shell/wiki/Languages-%28%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87%29)*
 
@@ -8,6 +8,7 @@
 | **`am`** <br/> [`amh`](http://www.ethnologue.com/language/amh) | **[Amharic](http://en.wikipedia.org/wiki/Amharic_language)** <br/> **አማርኛ** | Afro-Asiatic | `Ethi` |  |  |
 | **`ar`** <br/> [`ara`](http://www.ethnologue.com/language/ara) | **[Arabic](http://en.wikipedia.org/wiki/Arabic_language)** <br/> **العربية** | Afro-Asiatic | `Arab` | ✓ |  |
 | **`az`** <br/> [`aze`](http://www.ethnologue.com/language/aze) | **[Azerbaijani](http://en.wikipedia.org/wiki/Azerbaijani_language)** <br/> **Azərbaycanca** | Turkic | `Latn` |  |  |
+| **`ba`** <br/> [`bak`](http://www.ethnologue.com/language/bak) | **[Bashkir](http://en.wikipedia.org/wiki/Bashkir_language)** <br/> **башҡорт теле** | Turkic | `Cyrl` |  |  |
 | **`be`** <br/> [`bel`](http://www.ethnologue.com/language/bel) | **[Belarusian](http://en.wikipedia.org/wiki/Belarusian_language)** <br/> **беларуская** | Indo-European | `Cyrl` |  |  |
 | **`bg`** <br/> [`bul`](http://www.ethnologue.com/language/bul) | **[Bulgarian](http://en.wikipedia.org/wiki/Bulgarian_language)** <br/> **български** | Indo-European | `Cyrl` |  |  |
 | **`bn`** <br/> [`ben`](http://www.ethnologue.com/language/ben) | **[Bengali](http://en.wikipedia.org/wiki/Bengali_language)** <br/> **বাংলা** | Indo-European | `Beng` |  |  |
@@ -62,11 +63,13 @@
 | **`lt`** <br/> [`lit`](http://www.ethnologue.com/language/lit) | **[Lithuanian](http://en.wikipedia.org/wiki/Lithuanian_language)** <br/> **Lietuvių** | Indo-European | `Latn` |  |  |
 | **`lv`** <br/> [`lav`](http://www.ethnologue.com/language/lav) | **[Latvian](http://en.wikipedia.org/wiki/Latvian_language)** <br/> **Latviešu** | Indo-European | `Latn` |  |  |
 | **`mg`** <br/> [`mlg`](http://www.ethnologue.com/language/mlg) | **[Malagasy](http://en.wikipedia.org/wiki/Malagasy_language)** <br/> **Malagasy** | Austronesian | `Latn` |  |  |
+| **`mhr`** <br/> [`mhr`](http://www.ethnologue.com/language/mhr) | **[Eastern Mari](http://en.wikipedia.org/wiki/Eastern_Mari)** <br/> **Олык марий** | Uralic | `Cyrl` |  |  |
 | **`mi`** <br/> [`mri`](http://www.ethnologue.com/language/mri) | **[Maori](http://en.wikipedia.org/wiki/Maori_language)** <br/> **Māori** | Austronesian | `Latn` |  |  |
 | **`mk`** <br/> [`mkd`](http://www.ethnologue.com/language/mkd) | **[Macedonian](http://en.wikipedia.org/wiki/Macedonian_language)** <br/> **Македонски** | Indo-European | `Cyrl` |  |  |
 | **`ml`** <br/> [`mal`](http://www.ethnologue.com/language/mal) | **[Malayalam](http://en.wikipedia.org/wiki/Malayalam_language)** <br/> **മലയാളം** | Dravidian | `Mlym` |  |  |
 | **`mn`** <br/> [`mon`](http://www.ethnologue.com/language/mon) | **[Mongolian](http://en.wikipedia.org/wiki/Mongolian_language)** <br/> **Монгол** | Mongolic | `Cyrl` |  |  |
 | **`mr`** <br/> [`mar`](http://www.ethnologue.com/language/mar) | **[Marathi](http://en.wikipedia.org/wiki/Marathi_language)** <br/> **मराठी** | Indo-European | `Deva` |  |  |
+| **`mrj`** <br/> [`mrj`](http://www.ethnologue.com/language/mrj) | **[Hill Mari](http://en.wikipedia.org/wiki/Hill_Mari)** <br/> **Кырык мары** | Uralic | `Cyrl` |  |  |
 | **`ms`** <br/> [`msa`](http://www.ethnologue.com/language/msa) | **[Malay](http://en.wikipedia.org/wiki/Malay_language)** <br/> **Bahasa Melayu** | Austronesian | `Latn` |  |  |
 | **`mt`** <br/> [`mlt`](http://www.ethnologue.com/language/mlt) | **[Maltese](http://en.wikipedia.org/wiki/Maltese_language)** <br/> **Malti** | Afro-Asiatic | `Latn` |  |  |
 | **`mww`** <br/> [`mww`](http://www.ethnologue.com/language/mww) | **[Hmong Daw](http://en.wikipedia.org/wiki/Hmong_Daw)** <br/> **Hmoob Daw** | Hmong-Mien | `Latn` |  |  |
@@ -77,6 +80,7 @@
 | **`ny`** <br/> [`nya`](http://www.ethnologue.com/language/nya) | **[Chichewa](http://en.wikipedia.org/wiki/Chichewa_language)** <br/> **Nyanja** | Atlantic-Congo | `Latn` |  |  |
 | **`otq`** <br/> [`otq`](http://www.ethnologue.com/language/otq) | **[Querétaro Otomi](http://en.wikipedia.org/wiki/Querétaro_Otomi)** <br/> **Hñąñho** | Oto-Manguean | `Latn` |  |  |
 | **`pa`** <br/> [`pan`](http://www.ethnologue.com/language/pan) | **[Punjabi](http://en.wikipedia.org/wiki/Punjabi_language)** <br/> **ਪੰਜਾਬੀ** | Indo-European | `Guru` |  |  |
+| **`pap`** <br/> [`pap`](http://www.ethnologue.com/language/pap) | **[Papiamento](http://en.wikipedia.org/wiki/Papiamento_language)** <br/> **Papiamentu** | Indo-European | `Latn` |  |  |
 | **`pl`** <br/> [`pol`](http://www.ethnologue.com/language/pol) | **[Polish](http://en.wikipedia.org/wiki/Polish_language)** <br/> **Polski** | Indo-European | `Latn` |  |  |
 | **`ps`** <br/> [`pus`](http://www.ethnologue.com/language/pus) | **[Pashto](http://en.wikipedia.org/wiki/Pashto_language)** <br/> **پښتو** | Indo-European | `Arab` | ✓ |  |
 | **`pt`** <br/> [`por`](http://www.ethnologue.com/language/por) | **[Portuguese](http://en.wikipedia.org/wiki/Portuguese_language)** <br/> **Português** | Indo-European | `Latn` |  | ✓ |

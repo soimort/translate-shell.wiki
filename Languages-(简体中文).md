@@ -1,4 +1,4 @@
-*Generated from the source code of Translate Shell 0.9.5.*
+*Generated from the source code of Translate Shell 0.9.6.6.*
 
 *多语种版本: [英语](https://github.com/soimort/translate-shell/wiki/Languages) | [汉语 (简体中文)](https://github.com/soimort/translate-shell/wiki/Languages-%28%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87%29)*
 
@@ -8,6 +8,7 @@
 | **`am`** <br/> [`amh`](http://www.ethnologue.com/language/amh) | **[阿姆哈拉语](http://en.wikipedia.org/wiki/Amharic_language)** <br/> **አማርኛ** | 亚非 | 吉兹字母 |  |  |
 | **`ar`** <br/> [`ara`](http://www.ethnologue.com/language/ara) | **[阿拉伯语](http://en.wikipedia.org/wiki/Arabic_language)** <br/> **العربية** | 亚非 | 阿拉伯文 | ✓ |  |
 | **`az`** <br/> [`aze`](http://www.ethnologue.com/language/aze) | **[阿塞拜疆语](http://en.wikipedia.org/wiki/Azerbaijani_language)** <br/> **Azərbaycanca** | 突厥 | 拉丁字母 |  |  |
+| **`ba`** <br/> [`bak`](http://www.ethnologue.com/language/bak) | **[巴什基尔语](http://en.wikipedia.org/wiki/Bashkir_language)** <br/> **башҡорт теле** | 突厥 | 西里尔字母 |  |  |
 | **`be`** <br/> [`bel`](http://www.ethnologue.com/language/bel) | **[白俄罗斯语](http://en.wikipedia.org/wiki/Belarusian_language)** <br/> **беларуская** | 印欧 | 西里尔字母 |  |  |
 | **`bg`** <br/> [`bul`](http://www.ethnologue.com/language/bul) | **[保加利亚语](http://en.wikipedia.org/wiki/Bulgarian_language)** <br/> **български** | 印欧 | 西里尔字母 |  |  |
 | **`bn`** <br/> [`ben`](http://www.ethnologue.com/language/ben) | **[孟加拉语](http://en.wikipedia.org/wiki/Bengali_language)** <br/> **বাংলা** | 印欧 | 孟加拉文 |  |  |
@@ -62,11 +63,13 @@
 | **`lt`** <br/> [`lit`](http://www.ethnologue.com/language/lit) | **[立陶宛语](http://en.wikipedia.org/wiki/Lithuanian_language)** <br/> **Lietuvių** | 印欧 | 拉丁字母 |  |  |
 | **`lv`** <br/> [`lav`](http://www.ethnologue.com/language/lav) | **[拉脱维亚语](http://en.wikipedia.org/wiki/Latvian_language)** <br/> **Latviešu** | 印欧 | 拉丁字母 |  |  |
 | **`mg`** <br/> [`mlg`](http://www.ethnologue.com/language/mlg) | **[马尔加什语 / 马拉加斯语](http://en.wikipedia.org/wiki/Malagasy_language)** <br/> **Malagasy** | 南岛 | 拉丁字母 |  |  |
+| **`mhr`** <br/> [`mhr`](http://www.ethnologue.com/language/mhr) | **[东马里语](http://en.wikipedia.org/wiki/Eastern_Mari)** <br/> **Олык марий** | 乌拉尔 | 西里尔字母 |  |  |
 | **`mi`** <br/> [`mri`](http://www.ethnologue.com/language/mri) | **[毛利语](http://en.wikipedia.org/wiki/Maori_language)** <br/> **Māori** | 南岛 | 拉丁字母 |  |  |
 | **`mk`** <br/> [`mkd`](http://www.ethnologue.com/language/mkd) | **[马其顿语](http://en.wikipedia.org/wiki/Macedonian_language)** <br/> **Македонски** | 印欧 | 西里尔字母 |  |  |
 | **`ml`** <br/> [`mal`](http://www.ethnologue.com/language/mal) | **[马拉雅拉姆语](http://en.wikipedia.org/wiki/Malayalam_language)** <br/> **മലയാളം** | 达罗毗荼 | 马拉雅拉姆文 |  |  |
 | **`mn`** <br/> [`mon`](http://www.ethnologue.com/language/mon) | **[蒙古语](http://en.wikipedia.org/wiki/Mongolian_language)** <br/> **Монгол** | 蒙古 | 西里尔字母 |  |  |
 | **`mr`** <br/> [`mar`](http://www.ethnologue.com/language/mar) | **[马拉地语](http://en.wikipedia.org/wiki/Marathi_language)** <br/> **मराठी** | 印欧 | 达罗毗荼文 |  |  |
+| **`mrj`** <br/> [`mrj`](http://www.ethnologue.com/language/mrj) | **[山地马里语](http://en.wikipedia.org/wiki/Hill_Mari)** <br/> **Кырык мары** | 乌拉尔 | 西里尔字母 |  |  |
 | **`ms`** <br/> [`msa`](http://www.ethnologue.com/language/msa) | **[马来语](http://en.wikipedia.org/wiki/Malay_language)** <br/> **Bahasa Melayu** | 南岛 | 拉丁字母 |  |  |
 | **`mt`** <br/> [`mlt`](http://www.ethnologue.com/language/mlt) | **[马耳他语](http://en.wikipedia.org/wiki/Maltese_language)** <br/> **Malti** | 亚非 | 拉丁字母 |  |  |
 | **`mww`** <br/> [`mww`](http://www.ethnologue.com/language/mww) | **[白苗语](http://en.wikipedia.org/wiki/Hmong_Daw)** <br/> **Hmoob Daw** | 苗瑶 | 拉丁字母 |  |  |
@@ -77,6 +80,7 @@
 | **`ny`** <br/> [`nya`](http://www.ethnologue.com/language/nya) | **[齐切瓦语](http://en.wikipedia.org/wiki/Chichewa_language)** <br/> **Nyanja** | 尼日尔-刚果 | 拉丁字母 |  |  |
 | **`otq`** <br/> [`otq`](http://www.ethnologue.com/language/otq) | **[克雷塔罗奥托米语](http://en.wikipedia.org/wiki/Querétaro_Otomi)** <br/> **Hñąñho** | 欧托-曼格 | 拉丁字母 |  |  |
 | **`pa`** <br/> [`pan`](http://www.ethnologue.com/language/pan) | **[旁遮普语](http://en.wikipedia.org/wiki/Punjabi_language)** <br/> **ਪੰਜਾਬੀ** | 印欧 | 古木基文 |  |  |
+| **`pap`** <br/> [`pap`](http://www.ethnologue.com/language/pap) | **[帕皮阿门托语](http://en.wikipedia.org/wiki/Papiamento_language)** <br/> **Papiamentu** | 印欧 | 拉丁字母 |  |  |
 | **`pl`** <br/> [`pol`](http://www.ethnologue.com/language/pol) | **[波兰语](http://en.wikipedia.org/wiki/Polish_language)** <br/> **Polski** | 印欧 | 拉丁字母 |  |  |
 | **`ps`** <br/> [`pus`](http://www.ethnologue.com/language/pus) | **[普什图语](http://en.wikipedia.org/wiki/Pashto_language)** <br/> **پښتو** | 印欧 | 阿拉伯文 | ✓ |  |
 | **`pt`** <br/> [`por`](http://www.ethnologue.com/language/por) | **[葡萄牙语](http://en.wikipedia.org/wiki/Portuguese_language)** <br/> **Português** | 印欧 | 拉丁字母 |  | ✓ |
