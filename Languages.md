@@ -1,4 +1,4 @@
-*Generated from the source code of Translate Shell 0.9.6.6.*
+*Generated from the source code of Translate Shell 0.9.6.7.*
 
 *Version: [English](https://github.com/soimort/translate-shell/wiki/Languages) | [Chinese Simplified](https://github.com/soimort/translate-shell/wiki/Languages-%28%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87%29)*
 
