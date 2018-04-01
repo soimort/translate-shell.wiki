@@ -27,15 +27,9 @@ Available in official repositories:
 
 ## Arch Linux
 
-Available in the [Arch User Repository](https://aur.archlinux.org/packages/translate-shell/):
+Available in official repositories:
 
-    $ cower -d translate-shell
-    $ cd translate-shell/
-    $ makepkg -si
-
-Or simply (using yaourt):
-
-    $ yaourt -S translate-shell
+    $ sudo pacman -S translate-shell
 
 ## Source Mage GNU/Linux
 
