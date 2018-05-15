@@ -28,9 +28,14 @@ There is a (really) simple minor mode for Emacs [google-translate-mode.el](https
 
 ## Vim
 
-### Plugin for using translate-shell in vim
+### Plugins
+- [vim-translate](https://github.com/VincentCordobes/vim-translate) a tiny translate-shell wrapper for Vim.
 
-[translate-shell.vim](https://github.com/echuraev/translate-shell.vim) is a power and flexible plugin for translating text without leaving Vim. It provides a window that displays the translate of word under cursor, selected text or you can use "on fly" translation and translate inserted text.
+<p>
+<img  width="600" src="https://user-images.githubusercontent.com/7091110/39960996-7012d8fa-562d-11e8-9216-b604d43ad284.gif"></img>
+</p>
+
+- [translate-shell.vim](https://github.com/echuraev/translate-shell.vim) is a power and flexible plugin for translating text without leaving Vim. It provides a window that displays the translate of word under cursor, selected text or you can use "on fly" translation and translate inserted text.
 
 ![translate-shell.vim screencast](https://github.com/echuraev/translate-shell.vim/raw/master/doc/screencast.gif)
 
