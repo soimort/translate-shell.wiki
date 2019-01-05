@@ -45,6 +45,14 @@ Available in `test` grimoire:
 
     $ sudo eopkg install translate-shell
 
+## pkgsrc
+
+Available in pkgsrc:
+
+    $ cd /usr/pkgsrc/textproc/translate-shell
+    $ make install
+
+
 ## macOS
 
 ### Homebrew
