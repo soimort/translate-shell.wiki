@@ -34,7 +34,7 @@ Please install the [FriBidi](http://fribidi.org/) package.
 
 #### What is the "home language"?
 
-By default, home language is set to the language of your current locale (i.e. environment variable `LANGUAGE`, `LC_ALL` or `LANG`). It will affect the display in verbose mode. If you are comfortable with your current locale (for example, `en_US.UTF-8`), just leave it as it is.
+By default, home language is set to the language of your current locale (i.e. environment variable `LC_ALL` or `LANG`). It will affect the display in verbose mode. If you are comfortable with your current locale (for example, `en_US.UTF-8`), just leave it as it is.
 
 #### What is the target language, if I don't specify one?
 
