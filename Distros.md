@@ -4,8 +4,16 @@ Please feel free to add to this list :smile:
 
 Available in FreeBSD Ports collection:
 
-    $ cd /usr/ports/textproc/google-translate-cli
-    $ make && make install
+```console
+# cd /usr/ports/textproc/google-translate-cli
+# make && make install
+```
+
+Also available as a binary package:
+
+```console
+# pkg install google-translate-cli
+```
 
 ## Debian / Ubuntu
 
