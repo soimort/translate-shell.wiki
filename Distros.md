@@ -60,6 +60,15 @@ Available in pkgsrc:
     $ cd /usr/pkgsrc/textproc/translate-shell
     $ make install
 
+## NixOS
+
+In the official channels:
+
+    $ nix-env -iA nixos.translate-shell
+
+If using Nix as a package manager on top of another distro:
+
+    $ nix-env -iA nixpkgs.translate-shell
 
 ## macOS
 
