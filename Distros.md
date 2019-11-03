@@ -49,6 +49,10 @@ Available in `test` grimoire:
 
     # dnf install translate-shell
 
+## OpenSUSE (15.1 and Tumbleweed)
+
+    # zypper in translate-shell
+
 ## Solus
 
     $ sudo eopkg install translate-shell
