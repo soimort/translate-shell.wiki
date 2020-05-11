@@ -1,4 +1,4 @@
-*Generated from the source code of Translate Shell 0.9.6.7.*
+*Generated from the source code of Translate Shell 0.9.6.12.*
 
 *Version: [English](https://github.com/soimort/translate-shell/wiki/Languages) | [Chinese Simplified](https://github.com/soimort/translate-shell/wiki/Languages-%28%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87%29)*
 
@@ -78,6 +78,7 @@
 | **`nl`** <br/> [`nld`](http://www.ethnologue.com/language/nld) | **[Dutch](http://en.wikipedia.org/wiki/Dutch_language)** <br/> **Nederlands** | Indo-European | `Latn` |  | ✓ |
 | **`no`** <br/> [`nor`](http://www.ethnologue.com/language/nor) | **[Norwegian](http://en.wikipedia.org/wiki/Norwegian_language)** <br/> **Norsk** | Indo-European | `Latn` |  |  |
 | **`ny`** <br/> [`nya`](http://www.ethnologue.com/language/nya) | **[Chichewa](http://en.wikipedia.org/wiki/Chichewa_language)** <br/> **Nyanja** | Atlantic-Congo | `Latn` |  |  |
+| **`or`** <br/> [`ori`](http://www.ethnologue.com/language/ori) | **[Oriya](http://en.wikipedia.org/wiki/Oriya_language)** <br/> **ଓଡ଼ିଆ** | Indo-European | `Orya` |  |  |
 | **`otq`** <br/> [`otq`](http://www.ethnologue.com/language/otq) | **[Querétaro Otomi](http://en.wikipedia.org/wiki/Querétaro_Otomi)** <br/> **Hñąñho** | Oto-Manguean | `Latn` |  |  |
 | **`pa`** <br/> [`pan`](http://www.ethnologue.com/language/pan) | **[Punjabi](http://en.wikipedia.org/wiki/Punjabi_language)** <br/> **ਪੰਜਾਬੀ** | Indo-European | `Guru` |  |  |
 | **`pap`** <br/> [`pap`](http://www.ethnologue.com/language/pap) | **[Papiamento](http://en.wikipedia.org/wiki/Papiamento_language)** <br/> **Papiamentu** | Indo-European | `Latn` |  |  |
@@ -86,6 +87,7 @@
 | **`pt`** <br/> [`por`](http://www.ethnologue.com/language/por) | **[Portuguese](http://en.wikipedia.org/wiki/Portuguese_language)** <br/> **Português** | Indo-European | `Latn` |  | ✓ |
 | **`ro`** <br/> [`ron`](http://www.ethnologue.com/language/ron) | **[Romanian](http://en.wikipedia.org/wiki/Romanian_language)** <br/> **Română** | Indo-European | `Latn` |  |  |
 | **`ru`** <br/> [`rus`](http://www.ethnologue.com/language/rus) | **[Russian](http://en.wikipedia.org/wiki/Russian_language)** <br/> **Русский** | Indo-European | `Cyrl` |  | ✓ |
+| **`rw`** <br/> [`kin`](http://www.ethnologue.com/language/kin) | **[Kinyarwanda](http://en.wikipedia.org/wiki/Kinyarwanda_language)** <br/> **Ikinyarwanda** | Atlantic-Congo | `Latn` |  |  |
 | **`sd`** <br/> [`snd`](http://www.ethnologue.com/language/snd) | **[Sindhi](http://en.wikipedia.org/wiki/Sindhi_language)** <br/> **سنڌي** | Indo-European | `Arab` | ✓ |  |
 | **`si`** <br/> [`sin`](http://www.ethnologue.com/language/sin) | **[Sinhala](http://en.wikipedia.org/wiki/Sinhala_language)** <br/> **සිංහල** | Indo-European | `Sinh` |  |  |
 | **`sk`** <br/> [`slk`](http://www.ethnologue.com/language/slk) | **[Slovak](http://en.wikipedia.org/wiki/Slovak_language)** <br/> **Slovenčina** | Indo-European | `Latn` |  |  |
@@ -104,6 +106,7 @@
 | **`te`** <br/> [`tel`](http://www.ethnologue.com/language/tel) | **[Telugu](http://en.wikipedia.org/wiki/Telugu_language)** <br/> **తెలుగు** | Dravidian | `Telu` |  |  |
 | **`tg`** <br/> [`tgk`](http://www.ethnologue.com/language/tgk) | **[Tajik](http://en.wikipedia.org/wiki/Tajik_language)** <br/> **Тоҷикӣ** | Indo-European | `Cyrl` |  |  |
 | **`th`** <br/> [`tha`](http://www.ethnologue.com/language/tha) | **[Thai](http://en.wikipedia.org/wiki/Thai_language)** <br/> **ไทย** | Tai-Kadai | `Thai` |  |  |
+| **`tk`** <br/> [`tuk`](http://www.ethnologue.com/language/tuk) | **[Turkmen](http://en.wikipedia.org/wiki/Turkmen_language)** <br/> **Türkmen** | Turkic | `Latn` |  |  |
 | **`tl`** <br/> [`tgl`](http://www.ethnologue.com/language/tgl) | **[Filipino](http://en.wikipedia.org/wiki/Filipino_language)** <br/> **Tagalog** | Austronesian | `Latn` |  |  |
 | **`tlh`** <br/> [`tlh`](http://www.ethnologue.com/language/tlh) | **[Klingon](http://en.wikipedia.org/wiki/Klingon_language)** <br/> **tlhIngan Hol** | Artificial Language | `Latn` |  |  |
 | **`tlh-Qaak`** <br/> [`tlh`](http://www.ethnologue.com/language/tlh) | **[Klingon (pIqaD)](http://en.wikipedia.org/wiki/Klingon_language)** <br/> ** ** | Artificial Language | `Piqd` |  |  |
@@ -112,6 +115,7 @@
 | **`tt`** <br/> [`tat`](http://www.ethnologue.com/language/tat) | **[Tatar](http://en.wikipedia.org/wiki/Tatar_language)** <br/> **татарча** | Turkic | `Cyrl` |  |  |
 | **`ty`** <br/> [`tah`](http://www.ethnologue.com/language/tah) | **[Tahitian](http://en.wikipedia.org/wiki/Tahitian_language)** <br/> **Reo Tahiti** | Austronesian | `Latn` |  |  |
 | **`udm`** <br/> [`udm`](http://www.ethnologue.com/language/udm) | **[Udmurt](http://en.wikipedia.org/wiki/Udmurt_language)** <br/> **удмурт** | Uralic | `Cyrl` |  |  |
+| **`ug`** <br/> [`uig`](http://www.ethnologue.com/language/uig) | **[Uyghur](http://en.wikipedia.org/wiki/Uyghur_language)** <br/> **ئۇيغۇر تىلى** | Turkic | `Arab` | ✓ |  |
 | **`uk`** <br/> [`ukr`](http://www.ethnologue.com/language/ukr) | **[Ukrainian](http://en.wikipedia.org/wiki/Ukrainian_language)** <br/> **Українська** | Indo-European | `Cyrl` |  |  |
 | **`ur`** <br/> [`urd`](http://www.ethnologue.com/language/urd) | **[Urdu](http://en.wikipedia.org/wiki/Urdu_language)** <br/> **اُردُو** | Indo-European | `Arab` | ✓ |  |
 | **`uz`** <br/> [`uzb`](http://www.ethnologue.com/language/uzb) | **[Uzbek](http://en.wikipedia.org/wiki/Uzbek_language)** <br/> **Oʻzbek tili** | Turkic | `Latn` |  |  |
