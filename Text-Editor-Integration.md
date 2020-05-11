@@ -39,6 +39,10 @@ There is a (really) simple minor mode for Emacs [google-translate-mode.el](https
 
 ![translate-shell.vim screencast](https://github.com/echuraev/translate-shell.vim/raw/master/doc/screencast.gif)
 
+- [vim-translator](https://github.com/voldikss/vim-translator) is an asynchronous translating plugin for Vim/Neovim, it allows users to use multiple engines including `trans`
+
+![](https://user-images.githubusercontent.com/20282795/75086162-f6e0a300-556b-11ea-9ae8-81e028379a17.png)
+
 ### Translate on the Fly
 
 Add this line to your `~/.vimrc`: (translating to Japanese, for example)
