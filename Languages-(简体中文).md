@@ -1,4 +1,4 @@
-*Generated from the source code of Translate Shell 0.9.6.6.*
+*Generated from the source code of Translate Shell 0.9.6.12.*
 
 *多语种版本: [英语](https://github.com/soimort/translate-shell/wiki/Languages) | [汉语 (简体中文)](https://github.com/soimort/translate-shell/wiki/Languages-%28%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87%29)*
 
@@ -78,6 +78,7 @@
 | **`nl`** <br/> [`nld`](http://www.ethnologue.com/language/nld) | **[荷兰语](http://en.wikipedia.org/wiki/Dutch_language)** <br/> **Nederlands** | 印欧 | 拉丁字母 |  | ✓ |
 | **`no`** <br/> [`nor`](http://www.ethnologue.com/language/nor) | **[挪威语](http://en.wikipedia.org/wiki/Norwegian_language)** <br/> **Norsk** | 印欧 | 拉丁字母 |  |  |
 | **`ny`** <br/> [`nya`](http://www.ethnologue.com/language/nya) | **[齐切瓦语](http://en.wikipedia.org/wiki/Chichewa_language)** <br/> **Nyanja** | 尼日尔-刚果 | 拉丁字母 |  |  |
+| **`or`** <br/> [`ori`](http://www.ethnologue.com/language/ori) | **[奥里亚语](http://en.wikipedia.org/wiki/Oriya_language)** <br/> **ଓଡ଼ିଆ** | 印欧 | 奥里亚文 |  |  |
 | **`otq`** <br/> [`otq`](http://www.ethnologue.com/language/otq) | **[克雷塔罗奥托米语](http://en.wikipedia.org/wiki/Querétaro_Otomi)** <br/> **Hñąñho** | 欧托-曼格 | 拉丁字母 |  |  |
 | **`pa`** <br/> [`pan`](http://www.ethnologue.com/language/pan) | **[旁遮普语](http://en.wikipedia.org/wiki/Punjabi_language)** <br/> **ਪੰਜਾਬੀ** | 印欧 | 古木基文 |  |  |
 | **`pap`** <br/> [`pap`](http://www.ethnologue.com/language/pap) | **[帕皮阿门托语](http://en.wikipedia.org/wiki/Papiamento_language)** <br/> **Papiamentu** | 印欧 | 拉丁字母 |  |  |
@@ -86,6 +87,7 @@
 | **`pt`** <br/> [`por`](http://www.ethnologue.com/language/por) | **[葡萄牙语](http://en.wikipedia.org/wiki/Portuguese_language)** <br/> **Português** | 印欧 | 拉丁字母 |  | ✓ |
 | **`ro`** <br/> [`ron`](http://www.ethnologue.com/language/ron) | **[罗马尼亚语](http://en.wikipedia.org/wiki/Romanian_language)** <br/> **Română** | 印欧 | 拉丁字母 |  |  |
 | **`ru`** <br/> [`rus`](http://www.ethnologue.com/language/rus) | **[俄语](http://en.wikipedia.org/wiki/Russian_language)** <br/> **Русский** | 印欧 | 西里尔字母 |  | ✓ |
+| **`rw`** <br/> [`kin`](http://www.ethnologue.com/language/kin) | **[卢旺达语](http://en.wikipedia.org/wiki/Kinyarwanda_language)** <br/> **Ikinyarwanda** | 尼日尔-刚果 | 拉丁字母 |  |  |
 | **`sd`** <br/> [`snd`](http://www.ethnologue.com/language/snd) | **[信德语](http://en.wikipedia.org/wiki/Sindhi_language)** <br/> **سنڌي** | 印欧 | 阿拉伯文 | ✓ |  |
 | **`si`** <br/> [`sin`](http://www.ethnologue.com/language/sin) | **[僧伽罗语](http://en.wikipedia.org/wiki/Sinhala_language)** <br/> **සිංහල** | 印欧 | 僧伽罗文 |  |  |
 | **`sk`** <br/> [`slk`](http://www.ethnologue.com/language/slk) | **[斯洛伐克语](http://en.wikipedia.org/wiki/Slovak_language)** <br/> **Slovenčina** | 印欧 | 拉丁字母 |  |  |
@@ -104,6 +106,7 @@
 | **`te`** <br/> [`tel`](http://www.ethnologue.com/language/tel) | **[泰卢固语](http://en.wikipedia.org/wiki/Telugu_language)** <br/> **తెలుగు** | 达罗毗荼 | 泰卢固文 |  |  |
 | **`tg`** <br/> [`tgk`](http://www.ethnologue.com/language/tgk) | **[塔吉克语](http://en.wikipedia.org/wiki/Tajik_language)** <br/> **Тоҷикӣ** | 印欧 | 西里尔字母 |  |  |
 | **`th`** <br/> [`tha`](http://www.ethnologue.com/language/tha) | **[泰语](http://en.wikipedia.org/wiki/Thai_language)** <br/> **ไทย** | 壮侗 | 泰文 |  |  |
+| **`tk`** <br/> [`tuk`](http://www.ethnologue.com/language/tuk) | **[土库曼语](http://en.wikipedia.org/wiki/Turkmen_language)** <br/> **Türkmen** | 突厥 | 拉丁字母 |  |  |
 | **`tl`** <br/> [`tgl`](http://www.ethnologue.com/language/tgl) | **[菲律宾语 / 他加禄语](http://en.wikipedia.org/wiki/Filipino_language)** <br/> **Tagalog** | 南岛 | 拉丁字母 |  |  |
 | **`tlh`** <br/> [`tlh`](http://www.ethnologue.com/language/tlh) | **[克林贡语 (拉丁字母)](http://en.wikipedia.org/wiki/Klingon_language)** <br/> **tlhIngan Hol** | 人造语言 | 拉丁字母 |  |  |
 | **`tlh-Qaak`** <br/> [`tlh`](http://www.ethnologue.com/language/tlh) | **[克林贡语 (克林贡字母)](http://en.wikipedia.org/wiki/Klingon_language)** <br/> ** ** | 人造语言 | 克林贡字母 |  |  |
@@ -112,6 +115,7 @@
 | **`tt`** <br/> [`tat`](http://www.ethnologue.com/language/tat) | **[鞑靼语](http://en.wikipedia.org/wiki/Tatar_language)** <br/> **татарча** | 突厥 | 西里尔字母 |  |  |
 | **`ty`** <br/> [`tah`](http://www.ethnologue.com/language/tah) | **[塔希提语](http://en.wikipedia.org/wiki/Tahitian_language)** <br/> **Reo Tahiti** | 南岛 | 拉丁字母 |  |  |
 | **`udm`** <br/> [`udm`](http://www.ethnologue.com/language/udm) | **[乌德穆尔特语](http://en.wikipedia.org/wiki/Udmurt_language)** <br/> **удмурт** | 乌拉尔 | 西里尔字母 |  |  |
+| **`ug`** <br/> [`uig`](http://www.ethnologue.com/language/uig) | **[维吾尔语](http://en.wikipedia.org/wiki/Uyghur_language)** <br/> **ئۇيغۇر تىلى** | 突厥 | 阿拉伯文 | ✓ |  |
 | **`uk`** <br/> [`ukr`](http://www.ethnologue.com/language/ukr) | **[乌克兰语](http://en.wikipedia.org/wiki/Ukrainian_language)** <br/> **Українська** | 印欧 | 西里尔字母 |  |  |
 | **`ur`** <br/> [`urd`](http://www.ethnologue.com/language/urd) | **[乌尔都语](http://en.wikipedia.org/wiki/Urdu_language)** <br/> **اُردُو** | 印欧 | 阿拉伯文 | ✓ |  |
 | **`uz`** <br/> [`uzb`](http://www.ethnologue.com/language/uzb) | **[乌兹别克语](http://en.wikipedia.org/wiki/Uzbek_language)** <br/> **Oʻzbek tili** | 突厥 | 拉丁字母 |  |  |
