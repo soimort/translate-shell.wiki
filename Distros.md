@@ -16,6 +16,7 @@
   * [Solus](#solus)
   * [Source Mage](#source-mage-gnulinux)
 * [Unix-like](#unix-like)
+  * [DragonFlyBSD](#dragonflybsd)
   * [FreeBSD](#freebsd)
   * [pkgsrc](#pkgsrc)
 * [MacOS](#macos)
@@ -146,7 +147,19 @@ cast translate-shell
 
 ## Unix-like
 
+### DragonFlyBSD
+
+[![DPorts package](https://repology.org/badge/version-for-repo/dports/google-translate-cli.svg)](https://github.com/DragonFlyBSD/DPorts/tree/master/textproc/google-translate-cli)
+
+Available in DPorts collection:
+
+```console
+pkg install google-translate-cli
+```
+
 ### FreeBSD
+
+[![FreeBSD port](https://repology.org/badge/version-for-repo/freebsd/google-translate-cli.svg)](https://www.freshports.org/textproc/google-translate-cli)
 
 Available in FreeBSD Ports collection:
 
