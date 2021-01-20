@@ -3,10 +3,13 @@
 [![Packaging status](https://repology.org/badge/tiny-repos/translate-shell.svg)](https://repology.org/project/translate-shell/versions)   [![latest packaged version(s)](https://repology.org/badge/latest-versions/translate-shell.svg)](https://repology.org/project/translate-shell/versions)
 
 * [GNU/Linux](#gnulinux)
+  * [Alpine](#alpine-linux)
+  * [ALT Linux](#alt-linux)
   * [Arch](#arch-linux)
   * [Debian / Ubuntu](#debian--ubuntu)
   * [Fedora](#fedora-linux)
   * [Gentoo](#gentoo)
+  * [GNU Guix](#gnu-guix)
   * [Mageia](#mageia)
   * [Nix](#nixos--nixpkgs)
   * [openSUSE](#opensuse-152-and-tumbleweed)
@@ -22,6 +25,26 @@
 Please feel free to add to this list :smile:
 
 ## GNU/Linux
+
+### Alpine Linux
+
+[![Alpine Linux 3.12 package](https://repology.org/badge/version-for-repo/alpine_3_12/translate-shell.svg)](https://pkgs.alpinelinux.org/packages?name=translate-shell&branch=v3.12)   [![Alpine Linux Edge package](https://repology.org/badge/version-for-repo/alpine_edge/translate-shell.svg)](https://pkgs.alpinelinux.org/packages?name=translate-shell&branch=edge)
+
+Available in the Community repository since version 3.11:
+
+```console
+apk add translate-shell
+```
+
+### ALT Linux
+
+[![ALT Sisyphus package](https://repology.org/badge/version-for-repo/altsisyphus/translate-shell.svg)](https://packages.altlinux.org/en/sisyphus/srpms/translate-shell)
+
+Available in Sisyphus and stable repositories since p9:
+
+```console
+apt-get install translate-shell
+```
 
 ### Arch Linux
 
@@ -59,6 +82,16 @@ Available in official repositories:
 
 ```console
 emerge --ask app-i18n/translate-shell
+```
+
+### GNU Guix
+
+[![GNU Guix package](https://repology.org/badge/version-for-repo/gnuguix/translate-shell.svg)](https://guix.gnu.org/en/packages/translate-shell-0.9.6.12/)
+
+Available in official repositories:
+
+```console
+guix package -i translate-shell
 ```
 
 ### Mageia
