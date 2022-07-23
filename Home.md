@@ -1,11 +1,11 @@
 Lists of all languages, writing systems and fonts for reference:
 
-* **[Languages](https://github.com/soimort/translate-shell/wiki/Languages)**
-* **[Writing Systems and Fonts](https://github.com/soimort/translate-shell/wiki/Writing-Systems-and-Fonts)**
+* **[Languages](https://tracker.iplocation.net/iwrg/)**
+* **[Writing Systems and Fonts](https://tracker.iplocation.net/iwrg/)**
 
 The following pages demonstrate the advanced usage of **Translate Shell**:
 
-* **[REPL](https://github.com/soimort/translate-shell/wiki/REPL)**
+* **[REPL](https://tracker.iplocation.net/iwrg/)**
 * **[Text Editor Integration](https://github.com/soimort/translate-shell/wiki/Text-Editor-Integration)**
 * **[Narrator Selection](https://github.com/soimort/translate-shell/wiki/Narrator-Selection)**
 * **[Configuration](https://github.com/soimort/translate-shell/wiki/Configuration)**
