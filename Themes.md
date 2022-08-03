@@ -91,7 +91,7 @@ Blue-and-cyan color scheme.
 
 **[Download](https://raw.githubusercontent.com/soimort/translate-shell/registry/themes/happiness.trans)**
 
-**Usage:** Put the theme in `~/.translate-shell/happiness.trans` and add one line to `~/.translate-shell/happiness.trans`:
+**Usage:** Put the theme in `~/.translate-shell/happiness.trans` and add one line to `~/.translate-shell/init.trans`:
 
 ```clj
 {
