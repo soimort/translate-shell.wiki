@@ -13,7 +13,7 @@
 | **`ba`** <br/> [`bak`](http://www.ethnologue.com/language/bak) | **[巴什基尔语](http://en.wikipedia.org/wiki/ISO_639:bak)** <br/> **Башҡортса** | 突厥 | 西里尔字母 |  |  |
 | **`be`** <br/> [`bel`](http://www.ethnologue.com/language/bel) | **[白俄罗斯语](http://en.wikipedia.org/wiki/ISO_639:bel)** <br/> **беларуская** | 印欧 | 西里尔字母 |  |  |
 | **`bg`** <br/> [`bul`](http://www.ethnologue.com/language/bul) | **[保加利亚语](http://en.wikipedia.org/wiki/ISO_639:bul)** <br/> **български** | 印欧 | 西里尔字母 |  |  |
-| **`bho`** <br/> [`bho`](http://www.ethnologue.com/language/bho) | **[博杰普尔语](http://en.wikipedia.org/wiki/ISO_639:bho)** <br/> **भोजपुरी** | 印欧 | 达罗毗荼文 |  |  |
+| **`bho`** <br/> [`bho`](http://www.ethnologue.com/language/bho) | **[博杰普尔语](http://en.wikipedia.org/wiki/ISO_639:bho)** <br/> **भोजपुरी** | 印欧 | 天城文 |  |  |
 | **`bm`** <br/> [`bam`](http://www.ethnologue.com/language/bam) | **[班巴拉语](http://en.wikipedia.org/wiki/ISO_639:bam)** <br/> **Bamanankan** | 曼德 | 拉丁字母 |  |  |
 | **`bn`** <br/> [`ben`](http://www.ethnologue.com/language/ben) | **[孟加拉语](http://en.wikipedia.org/wiki/ISO_639:ben)** <br/> **বাংলা** | 印欧 | 孟加拉文 |  |  |
 | **`bo`** <br/> [`bod`](http://www.ethnologue.com/language/bod) | **[藏语](http://en.wikipedia.org/wiki/ISO_639:bod)** <br/> **བོད་ཡིག** | 汉藏 | 藏文 |  |  |
@@ -29,7 +29,7 @@
 | **`cy`** <br/> [`cym`](http://www.ethnologue.com/language/cym) | **[威尔士语](http://en.wikipedia.org/wiki/ISO_639:cym)** <br/> **Cymraeg** | 印欧 | 拉丁字母 |  |  |
 | **`da`** <br/> [`dan`](http://www.ethnologue.com/language/dan) | **[丹麦语](http://en.wikipedia.org/wiki/ISO_639:dan)** <br/> **Dansk** | 印欧 | 拉丁字母 |  |  |
 | **`de`** <br/> [`deu`](http://www.ethnologue.com/language/deu) | **[德语](http://en.wikipedia.org/wiki/ISO_639:deu)** <br/> **Deutsch** | 印欧 | 拉丁字母 |  | ✓ |
-| **`doi`** <br/> [`doi`](http://www.ethnologue.com/language/doi) | **[多格拉语](http://en.wikipedia.org/wiki/ISO_639:doi)** <br/> **डोगरी** | 印欧 | 达罗毗荼文 |  |  |
+| **`doi`** <br/> [`doi`](http://www.ethnologue.com/language/doi) | **[多格拉语](http://en.wikipedia.org/wiki/ISO_639:doi)** <br/> **डोगरी** | 印欧 | 天城文 |  |  |
 | **`dv`** <br/> [`div`](http://www.ethnologue.com/language/div) | **[迪维希语](http://en.wikipedia.org/wiki/ISO_639:div)** <br/> **ދިވެހި** | 印欧 | 它拿字母 | ✓ |  |
 | **`dz`** <br/> [`dzo`](http://www.ethnologue.com/language/dzo) | **[宗喀语](http://en.wikipedia.org/wiki/ISO_639:dzo)** <br/> **རྫོང་ཁ** | 汉藏 | 藏文 |  |  |
 | **`ee`** <br/> [`ewe`](http://www.ethnologue.com/language/ewe) | **[埃维语](http://en.wikipedia.org/wiki/ISO_639:ewe)** <br/> **Eʋegbe** | 大西洋-刚果 | 拉丁字母 |  |  |
@@ -50,12 +50,12 @@
 | **`gd`** <br/> [`gla`](http://www.ethnologue.com/language/gla) | **[苏格兰盖尔语](http://en.wikipedia.org/wiki/ISO_639:gla)** <br/> **Gàidhlig** | 印欧 | 拉丁字母 |  |  |
 | **`gl`** <br/> [`glg`](http://www.ethnologue.com/language/glg) | **[加利西亚语](http://en.wikipedia.org/wiki/ISO_639:glg)** <br/> **Galego** | 印欧 | 拉丁字母 |  |  |
 | **`gn`** <br/> [`gug`](http://www.ethnologue.com/language/gug) | **[瓜拉尼语](http://en.wikipedia.org/wiki/ISO_639:gug)** <br/> **Avañe'ẽ** | 图皮 | 拉丁字母 |  |  |
-| **`gom`** <br/> [`gom`](http://www.ethnologue.com/language/gom) | **[孔卡尼语](http://en.wikipedia.org/wiki/ISO_639:gom)** <br/> **कोंकणी** | 印欧 | 达罗毗荼文 |  |  |
+| **`gom`** <br/> [`gom`](http://www.ethnologue.com/language/gom) | **[孔卡尼语](http://en.wikipedia.org/wiki/ISO_639:gom)** <br/> **कोंकणी** | 印欧 | 天城文 |  |  |
 | **`gu`** <br/> [`guj`](http://www.ethnologue.com/language/guj) | **[古吉拉特语](http://en.wikipedia.org/wiki/ISO_639:guj)** <br/> **ગુજરાતી** | 印欧 | 古吉拉特文 |  |  |
 | **`ha`** <br/> [`hau`](http://www.ethnologue.com/language/hau) | **[豪萨语](http://en.wikipedia.org/wiki/ISO_639:hau)** <br/> **Hausa** | 亚非 | 拉丁字母 |  |  |
 | **`haw`** <br/> [`haw`](http://www.ethnologue.com/language/haw) | **[夏威夷语](http://en.wikipedia.org/wiki/ISO_639:haw)** <br/> **ʻŌlelo Hawaiʻi** | 南岛 | 拉丁字母 |  |  |
 | **`he`** <br/> [`heb`](http://www.ethnologue.com/language/heb) | **[希伯来语](http://en.wikipedia.org/wiki/ISO_639:heb)** <br/> **עִבְרִית** | 亚非 | 希伯来文 | ✓ |  |
-| **`hi`** <br/> [`hin`](http://www.ethnologue.com/language/hin) | **[印地语](http://en.wikipedia.org/wiki/ISO_639:hin)** <br/> **हिन्दी** | 印欧 | 达罗毗荼文 |  |  |
+| **`hi`** <br/> [`hin`](http://www.ethnologue.com/language/hin) | **[印地语](http://en.wikipedia.org/wiki/ISO_639:hin)** <br/> **हिन्दी** | 印欧 | 天城文 |  |  |
 | **`hmn`** <br/> [`hmn`](http://www.ethnologue.com/language/hmn) | **[苗语](http://en.wikipedia.org/wiki/ISO_639:hmn)** <br/> **Hmoob** | 苗瑶 | 拉丁字母 |  |  |
 | **`hr`** <br/> [`hrv`](http://www.ethnologue.com/language/hrv) | **[克罗地亚语](http://en.wikipedia.org/wiki/ISO_639:hrv)** <br/> **Hrvatski** | 印欧 | 拉丁字母 |  |  |
 | **`hsb`** <br/> [`hsb`](http://www.ethnologue.com/language/hsb) | **[上索布语](http://en.wikipedia.org/wiki/ISO_639:hsb)** <br/> **Hornjoserbšćina** | 印欧 | 拉丁字母 |  |  |
@@ -91,7 +91,7 @@
 | **`lus`** <br/> [`lus`](http://www.ethnologue.com/language/lus) | **[米佐语](http://en.wikipedia.org/wiki/ISO_639:lus)** <br/> **Mizo ṭawng** | 汉藏 | 拉丁字母 |  |  |
 | **`lv`** <br/> [`lav`](http://www.ethnologue.com/language/lav) | **[拉脱维亚语](http://en.wikipedia.org/wiki/ISO_639:lav)** <br/> **Latviešu** | 印欧 | 拉丁字母 |  |  |
 | **`lzh`** <br/> [`lzh`](http://www.ethnologue.com/language/lzh) | **[文言](http://en.wikipedia.org/wiki/ISO_639:lzh)** <br/> **文言** | 汉藏 | 简体汉字 |  |  |
-| **`mai`** <br/> [`mai`](http://www.ethnologue.com/language/mai) | **[迈蒂利语](http://en.wikipedia.org/wiki/ISO_639:mai)** <br/> **मैथिली** | 印欧 | 达罗毗荼文 |  |  |
+| **`mai`** <br/> [`mai`](http://www.ethnologue.com/language/mai) | **[迈蒂利语](http://en.wikipedia.org/wiki/ISO_639:mai)** <br/> **मैथिली** | 印欧 | 天城文 |  |  |
 | **`mg`** <br/> [`mlg`](http://www.ethnologue.com/language/mlg) | **[马尔加什语 / 马拉加斯语](http://en.wikipedia.org/wiki/ISO_639:mlg)** <br/> **Malagasy** | 南岛 | 拉丁字母 |  |  |
 | **`mhr`** <br/> [`mhr`](http://www.ethnologue.com/language/mhr) | **[东马里语](http://en.wikipedia.org/wiki/ISO_639:mhr)** <br/> **Олык марий** | 乌拉尔 | 西里尔字母 |  |  |
 | **`mi`** <br/> [`mri`](http://www.ethnologue.com/language/mri) | **[毛利语](http://en.wikipedia.org/wiki/ISO_639:mri)** <br/> **Māori** | 南岛 | 拉丁字母 |  |  |
@@ -100,12 +100,12 @@
 | **`mn`** <br/> [`mon`](http://www.ethnologue.com/language/mon) | **[蒙古语](http://en.wikipedia.org/wiki/ISO_639:mon)** <br/> **Монгол** | 蒙古 | 西里尔字母 |  |  |
 | **`mn-Mong`** <br/> [`mon`](http://www.ethnologue.com/language/mon) | **[蒙古语 (传统蒙文)](http://en.wikipedia.org/wiki/ISO_639:mon)** <br/> **ᠮᠣᠩᠭᠣᠯ** | 蒙古 | 传统蒙文 |  |  |
 | **`mni-Mtei`** <br/> [`mni`](http://www.ethnologue.com/language/mni) | **[曼尼普尔语](http://en.wikipedia.org/wiki/ISO_639:mni)** <br/> **ꯃꯤꯇꯩꯂꯣꯟ** | 汉藏 | 曼尼普尔文 |  |  |
-| **`mr`** <br/> [`mar`](http://www.ethnologue.com/language/mar) | **[马拉地语](http://en.wikipedia.org/wiki/ISO_639:mar)** <br/> **मराठी** | 印欧 | 达罗毗荼文 |  |  |
+| **`mr`** <br/> [`mar`](http://www.ethnologue.com/language/mar) | **[马拉地语](http://en.wikipedia.org/wiki/ISO_639:mar)** <br/> **मराठी** | 印欧 | 天城文 |  |  |
 | **`mrj`** <br/> [`mrj`](http://www.ethnologue.com/language/mrj) | **[山地马里语](http://en.wikipedia.org/wiki/ISO_639:mrj)** <br/> **Кырык мары** | 乌拉尔 | 西里尔字母 |  |  |
 | **`ms`** <br/> [`msa`](http://www.ethnologue.com/language/msa) | **[马来语](http://en.wikipedia.org/wiki/ISO_639:msa)** <br/> **Bahasa Melayu** | 南岛 | 拉丁字母 |  |  |
 | **`mt`** <br/> [`mlt`](http://www.ethnologue.com/language/mlt) | **[马耳他语](http://en.wikipedia.org/wiki/ISO_639:mlt)** <br/> **Malti** | 亚非 | 拉丁字母 |  |  |
 | **`my`** <br/> [`mya`](http://www.ethnologue.com/language/mya) | **[缅甸语](http://en.wikipedia.org/wiki/ISO_639:mya)** <br/> **မြန်မာစာ** | 汉藏 | 缅文 |  |  |
-| **`ne`** <br/> [`nep`](http://www.ethnologue.com/language/nep) | **[尼泊尔语](http://en.wikipedia.org/wiki/ISO_639:nep)** <br/> **नेपाली** | 印欧 | 达罗毗荼文 |  |  |
+| **`ne`** <br/> [`nep`](http://www.ethnologue.com/language/nep) | **[尼泊尔语](http://en.wikipedia.org/wiki/ISO_639:nep)** <br/> **नेपाली** | 印欧 | 天城文 |  |  |
 | **`nl`** <br/> [`nld`](http://www.ethnologue.com/language/nld) | **[荷兰语](http://en.wikipedia.org/wiki/ISO_639:nld)** <br/> **Nederlands** | 印欧 | 拉丁字母 |  | ✓ |
 | **`no`** <br/> [`nor`](http://www.ethnologue.com/language/nor) | **[挪威语](http://en.wikipedia.org/wiki/ISO_639:nor)** <br/> **Norsk** | 印欧 | 拉丁字母 |  |  |
 | **`nso`** <br/> [`nso`](http://www.ethnologue.com/language/nso) | **[北索托语](http://en.wikipedia.org/wiki/ISO_639:nso)** <br/> **Sepedi** | 大西洋-刚果 | 拉丁字母 |  |  |
@@ -126,7 +126,7 @@
 | **`ro`** <br/> [`ron`](http://www.ethnologue.com/language/ron) | **[罗马尼亚语](http://en.wikipedia.org/wiki/ISO_639:ron)** <br/> **Română** | 印欧 | 拉丁字母 |  |  |
 | **`ru`** <br/> [`rus`](http://www.ethnologue.com/language/rus) | **[俄语](http://en.wikipedia.org/wiki/ISO_639:rus)** <br/> **Русский** | 印欧 | 西里尔字母 |  | ✓ |
 | **`rw`** <br/> [`kin`](http://www.ethnologue.com/language/kin) | **[卢旺达语](http://en.wikipedia.org/wiki/ISO_639:kin)** <br/> **Ikinyarwanda** | 大西洋-刚果 | 拉丁字母 |  |  |
-| **`sa`** <br/> [`san`](http://www.ethnologue.com/language/san) | **[梵语](http://en.wikipedia.org/wiki/ISO_639:san)** <br/> **संस्कृतम्** | 印欧 | 达罗毗荼文 |  |  |
+| **`sa`** <br/> [`san`](http://www.ethnologue.com/language/san) | **[梵语](http://en.wikipedia.org/wiki/ISO_639:san)** <br/> **संस्कृतम्** | 印欧 | 天城文 |  |  |
 | **`sah`** <br/> [`sah`](http://www.ethnologue.com/language/sah) | **[雅库特语](http://en.wikipedia.org/wiki/ISO_639:sah)** <br/> **Sakha** | 突厥 | 拉丁字母 |  |  |
 | **`sd`** <br/> [`snd`](http://www.ethnologue.com/language/snd) | **[信德语](http://en.wikipedia.org/wiki/ISO_639:snd)** <br/> **سنڌي** | 印欧 | 阿拉伯文 | ✓ |  |
 | **`si`** <br/> [`sin`](http://www.ethnologue.com/language/sin) | **[僧伽罗语](http://en.wikipedia.org/wiki/ISO_639:sin)** <br/> **සිංහල** | 印欧 | 僧伽罗文 |  |  |
