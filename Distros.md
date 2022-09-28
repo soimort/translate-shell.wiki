@@ -15,6 +15,8 @@
   * [openSUSE](#opensuse-152-and-tumbleweed)
   * [Solus](#solus)
   * [Source Mage](#source-mage-gnulinux)
+  * [Void Linux](#void-linux)
+
 * [Unix-like](#unix-like)
   * [DragonFlyBSD](#dragonflybsd)
   * [FreeBSD](#freebsd)
@@ -143,6 +145,14 @@ Available in `test` grimoire:
 
 ```console
 cast translate-shell
+```
+
+### Void Linux
+
+[![Void Linux package](https://repology.org/badge/version-for-repo/void_x86_64/translate-shell.svg)](https://repology.org/project/translate-shell/versions)
+
+```console
+xbps-install -S translate-shell
 ```
 
 ## Unix-like
