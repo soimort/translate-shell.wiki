@@ -7,7 +7,7 @@ A configuration file ("initialization script") can be put into one of the follow
 
 A sample `init.trans` file:
 
-(using brief mode, English as home language (TODO what home language mean?), translating to Chinese)
+(using brief mode, English as home language (language for this app labels), translating to Chinese)
 
 ```clj
 {
