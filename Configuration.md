@@ -7,7 +7,7 @@ A configuration file ("initialization script") can be put into one of the follow
 
 A sample `init.trans` file:
 
-(using brief mode, English as home language (language for this app labels), translating to Chinese)
+(using brief mode, English as host/interface language, translating to Chinese)
 
 ```clj
 {
@@ -20,7 +20,7 @@ A sample `init.trans` file:
 
 Another sample:
 
-(using verbose mode, not showing original text, using 2-space indentation, viewing in a terminal pager, English as home language, translating to German and French via [Bing Translator](https://www.bing.com/translator) with a customized user-agent string)
+(using verbose mode, not showing original text, using 2-space indentation, viewing in a terminal pager, English as host language, translating to German and French via [Bing Translator](https://www.bing.com/translator) with a customized user-agent string)
 
 ```clj
 {
