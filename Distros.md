@@ -171,17 +171,17 @@ pkg install google-translate-cli
 
 [![FreeBSD port](https://repology.org/badge/version-for-repo/freebsd/google-translate-cli.svg)](https://www.freshports.org/textproc/google-translate-cli)
 
-Available in FreeBSD Ports collection:
+Available in FreeBSD Ports collection and as package:
 
 ```console
-cd /usr/ports/textproc/google-translate-cli
+cd /usr/ports/textproc/translate-shell
 make && make install
 ```
 
 Also available as a binary package:
 
 ```console
-pkg install google-translate-cli
+pkg install translate-shell
 ```
 
 ### pkgsrc
