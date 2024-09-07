@@ -8,7 +8,7 @@ translate(){
     cd ~
 }
 tze() {
-    translate "$@" '|' 'source translate -no-theme -no-autocorrect -no-auto -t en -s zh'
+    translate "$@" '|' 'source translate -no-autocorrect -no-auto -t en -s zh'
 }
 tez() {
     translate "$@" '|' 'source translate -show-original n -show-original-phonetics n -no-autocorrect -no-auto -s en -t zh-CN'
