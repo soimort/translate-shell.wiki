@@ -9,11 +9,9 @@ translate(){
 }
 tze() {
     translate "$@" '|' 'source translate -no-theme -no-autocorrect -no-auto -t en -s zh'
-    # cache_exec sudo -u transl proxychains -q -f /home/transl/proxychains.conf bash -c "source translate -no-theme -no-autocorrect -no-play -no-pager -no-browser -no-init -no-auto -t en -s zh \"$@\"" 2>/dev/null
 }
 tez() {
     translate "$@" '|' 'source translate -show-original n -show-original-phonetics n -no-autocorrect -no-auto -s en -t zh-CN'
-    # cache_exec sudo -u transl proxychains -q -f /home/transl/proxychains.conf bash -c "source translate -show-original n -show-original-phonetics n -no-theme -no-autocorrect -no-play -no-pager -no-browser -no-init -no-auto -s en -t zh-CN \"$s\""
 }
 tre() {
     translate "$@" '|' 'source translate -show-original n -show-original-phonetics n -no-auto -t en -s ru'
@@ -23,6 +21,5 @@ ter() {
 }
 tue() {
     translate "$@" '|' 'source translate -t en'
-    # cache_exec proxychains -q -f /home/u/proxychains.conf sudo -u transl bash -c "source translate -no-pager -no-browser -no-init -t en \"$@\""
 }
 ```
