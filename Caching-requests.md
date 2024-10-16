@@ -2,7 +2,7 @@
 function cache_exec() {
   if [ -z "$1" ] ; then echo cache_exec no \$1 for command name; return 1 ; fi
   
-  local SUCCESS_LENGHT_TRASHOLD=5
+  local SUCCESS_LENGHT_TRASHOLD=2
   local CACHE_TIME=36000 # 10 hours
   local CACHE_DIR=/tmp/cache_exec
 
