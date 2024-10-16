@@ -1,4 +1,5 @@
 ```bash
+#!/usr/bin/env bash
 function cache_exec() {
   if [ -z "$1" ] ; then echo cache_exec no \$1 for command name; return 1 ; fi
   
