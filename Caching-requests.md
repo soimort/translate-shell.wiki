@@ -1,3 +1,4 @@
+This is function for Bash shell users that should be saved in ~/.bashrc file
 ```bash
 #!/usr/bin/env bash
 function cache_exec() {
